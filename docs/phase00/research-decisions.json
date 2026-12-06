@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-06",
+  "model_path": {
+    "preferred": "B: independent LiteCASS-inspired reproduction",
+    "status": "provisional",
+    "official_checkpoint_verified": false,
+    "author_contact_sent": false,
+    "baseline": "BandIt v2 remains a separately named research candidate",
+    "baseline_limitations": ["Configured for mono; channel batching is not joint stereo inference", "Upstream whole-output allocation does not establish bounded memory", "Checkpoint safety and redistribution review incomplete"]
+  },
+  "implementation_assumptions": {
+    "status": "not frozen; no model implementation authorized by this record",
+    "inferred_hop_samples": 512,
+    "unresolved": ["Window function, centering and padding", "Convolution kernels, biases, skip fusion and exact decoder widths", "Nyquist restoration value", "Channel sharing of masks", "Intermediate loss weight and reduction", "Spatialization distributions and random seeds"]
+  },
+  "resource_policy": {
+    "large_audio_download_approved": false,
+    "internet_quota_bytes": null,
+    "paid_compute_approved": false,
+    "full_training_estimate": null,
+    "pilot_proposal": {"status": "not approved or executed", "wall_minutes": 15, "cpu_threads": 2, "rss_limit_bytes": 1073741824, "temporary_disk_limit_bytes": 1073741824},
+    "storage_planning": "Reserve at least three times the selected compressed download for archives, decoded work and intermediates; verify exact manifest sizes before acquisition. This is a planning allowance, not a measured dataset expansion ratio.",
+    "fallback": "If rights, compute or model availability cannot be resolved, keep the product research-only; do not ship an unverified model or claim separation capability."
+  },
+  "distribution": {
+    "source_license": "Preserve existing PolyForm Noncommercial 1.0.0",
+    "third_party_license_override": false,
+    "training_data_approved": false,
+    "model_redistribution_approved": false,
+    "ffmpeg_policy": "Candidate LGPL-only shared build; exact binary and codec audit required",
+    "desktop_binary_audit_complete": false
+  }
+}

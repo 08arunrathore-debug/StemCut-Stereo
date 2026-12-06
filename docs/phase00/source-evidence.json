@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "LiteCASS v1 PDF",
+      "url": "https://arxiv.org/pdf/2609.23453v1",
+      "checked_on": "2026-12-06",
+      "bytes": 451614,
+      "sha256": "065ce828f5f3fc8982a424128ffee4ca169faf9ab87b75a920df39d1907cee23",
+      "local_evidence": "local-reports/phase00/litecass-v1.pdf",
+      "redistributed": false
+    },
+    {
+      "name": "DnR 3.0.0 release metadata",
+      "url": "https://zenodo.org/api/records/12658755",
+      "checked_on": "2026-12-06",
+      "bytes": 5464,
+      "sha256": "9ff7e3c15742e6a83d0625ee09331bc705aeb101246849bdea15c4d50ea428bd",
+      "local_evidence": "local-reports/phase00/zenodo-data.json",
+      "redistributed": false
+    },
+    {
+      "name": "BandIt v1 release metadata",
+      "url": "https://zenodo.org/api/records/12701995",
+      "checked_on": "2026-12-06",
+      "bytes": 5437,
+      "sha256": "543affe65d72e0132b9d45a22b73e3d22d33eecbe7003b38f067e66c4d6d83c3",
+      "local_evidence": "local-reports/phase00/zenodo-model.json",
+      "redistributed": false
+    },
+    {
+      "name": "DnR source metadata archive",
+      "url": "https://zenodo.org/records/12658755/files/dnr-v3-multi-metadata.tar.gz?download=1",
+      "checked_on": "2026-12-06",
+      "bytes": 15222452,
+      "sha256": "777202b3c9d12e610c6f0c6567dbf1a0af5e81c7f02f7ccb4d6f8d390cd4fe05",
+      "local_evidence": "local-reports/phase00/dnr-v3-multi-metadata.tar.gz",
+      "redistributed": false
+    },
+    {
+      "name": "GitHub repository search LiteCASS",
+      "url": "https://api.github.com/search/repositories?q=LiteCASS",
+      "checked_on": "2026-12-06",
+      "bytes": 55,
+      "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+      "local_evidence": "local-reports/phase00/litecass-github-search.json",
+      "redistributed": false
+    },
+    {
+      "name": "HuggingFace model search LiteCASS",
+      "url": "https://huggingface.co/api/models?search=LiteCASS",
+      "checked_on": "2026-12-06",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "local_evidence": "local-reports/phase00/litecass-model-search.json",
+      "redistributed": false
+    },
+    {
+      "name": "HuggingFace dataset release metadata",
+      "url": "https://huggingface.co/api/datasets/kwatcharasupat/dnr-v3-multilingual",
+      "checked_on": "2026-12-06",
+      "bytes": 4101560,
+      "sha256": "c2d6cd39ebffd13de55f05bcbddd3901af11a972de84afea3a766e80c54f4dfe",
+      "local_evidence": "local-reports/phase00/hf-info.json",
+      "redistributed": false
+    },
+    {
+      "name": "DnR wiki Licenses.md",
+      "url": "https://github.com/kwatcharasupat/divide-and-remaster-v3/wiki/Licenses",
+      "revision": "391dd60b24cf1c6ac8fe123d6e29cd93196d4886",
+      "checked_on": "2026-12-06",
+      "bytes": 7105,
+      "sha256": "8739ba057e8614d55fa394ec8fe2625f189621bb40484d80f0c171bf13e4341d",
+      "redistributed": false
+    },
+    {
+      "name": "DnR wiki Dataset-Structure.md",
+      "url": "https://github.com/kwatcharasupat/divide-and-remaster-v3/wiki/Dataset-Structure",
+      "revision": "391dd60b24cf1c6ac8fe123d6e29cd93196d4886",
+      "checked_on": "2026-12-06",
+      "bytes": 4469,
+      "sha256": "55fa73abae6e09d5cce4539bfd73a379b877216f4c879cf75acec5cf9cbabb56",
+      "redistributed": false
+    },
+    {
+      "name": "DnR wiki Getting-the-Dataset.md",
+      "url": "https://github.com/kwatcharasupat/divide-and-remaster-v3/wiki/Getting-the-Dataset",
+      "revision": "391dd60b24cf1c6ac8fe123d6e29cd93196d4886",
+      "checked_on": "2026-12-06",
+      "bytes": 8900,
+      "sha256": "c8877e4dc68652e5efcca98921a654287f771b5e7c9effddad5bf050c0ecdf35",
+      "redistributed": false
+    }
+  ]
+}

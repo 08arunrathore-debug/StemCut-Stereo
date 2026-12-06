@@ -30,24 +30,16 @@ numbered subtask and retains dependencies, evidence and blockers.
 
 ## Phase 00 report
 
-- Implementation: primary-source investigation and six research/design documents;
-  exact approved plan imported; source license preserved; numbered task ledger.
-- Files: docs/research-foundation.md, model-specification.md, licensing-review.md,
-  benchmark-protocol.md, risk-register.md, adr/0001-model-path.md, task-status.json;
-  THIRD_PARTY_NOTICES.md, SECURITY.md, .gitignore, plan and this status file.
-- Architecture: provisional Path B research; A remains open; no implicit BandIt
-  substitution. See ADR 0001.
-- Actual checks: read arXiv v1 full HTML; inspected pinned upstream READMEs and
-  BandIt inference script; GitHub commit API; Zenodo artifact metadata/license;
-  CPU/RAM/disk inventory; local FFmpeg version/build flags; `git diff --check`.
-- Security/performance: no checkpoint deserialization, data download, training,
-  paid resource provisioning or application telemetry; local GPL FFmpeg not bundled.
-- Limitations: paper figures/source still need review; no author contact sent;
-  missing model, rights and fixed benchmark evidence. No measured ML result.
-- Acceptance: G00 **not passed**. Research metadata alone is insufficient.
-- Remaining: source-corpus audit, trusted artifact, stereo compatibility, exact
-  architecture unknowns, fixed test split, stereo limits and reference hardware.
-- Next safe task: independent phase-01 infrastructure with tests.
+See the detailed [phase-00 report](docs/phase00/report.md) and
+[machine-readable gate](docs/phase00/gate.json). Full paper and architecture-figure
+review, metadata inspection, source-rights inventory and packaging policies are
+recorded. The 200 candidate test IDs are reproducible; audio rights, waveform
+integrity, independent listening material, model-path confirmation, benchmark
+approval and pilot resources remain unresolved. G00 **has not passed**.
+Validation: 72 tests passed; Ruff and MyPy passed; real metadata reinspection
+matched the candidate selection byte-for-byte. No ML benchmark was executed.
+
+No model/data phase should advance until the required evidence is available.
 
 ## Phase 01 report
 

@@ -1,0 +1,21 @@
+{
+  "checked_on": "2026-12-06",
+  "machine": "x86_64",
+  "system": "Linux",
+  "kernel": "7.0.0-43-generic",
+  "cpu": "11th Gen Intel(R) Core(TM) i3-1115G4 @ 3.00GHz",
+  "logical_cpus": 4,
+  "ram_bytes": 7573733376,
+  "available_ram_bytes": 1652359168,
+  "free_disk_bytes": 300257923072,
+  "nvidia_smi_available": false,
+  "download_measurement": {
+    "source": "Zenodo metadata endpoint",
+    "bytes": 15222452,
+    "seconds": 55.154,
+    "megabits_per_second": 2.208,
+    "scope": "single transfer, not ISP speed/quota verification"
+  },
+  "internet_quota_bytes": null,
+  "reference_hardware_approved": false
+}

@@ -9,7 +9,9 @@ not implementation or product-performance evidence.
    Full HTML, architecture description, tables and figure references inspected.
    No official implementation/checkpoint link was identified in that source.
    Search did not establish an official release; absence is not proof none exists.
-   Figure-level details and supplementary/source comparison remain open.
+   The five-page PDF, two figures and three tables were reviewed; no separate
+   supplement or author-provided artifact link was identified. Exact unknowns
+   remain documented in the model specification.
 2. [BandIt repository](https://github.com/kwatcharasupat/bandit-v2), inspected
    commit `d5563d9031e95fdaa3e5a73d5020b9a0df61adb6`. Apache-2.0 code;
    README links [weights v1](https://zenodo.org/records/12701995).
@@ -23,18 +25,19 @@ not implementation or product-performance evidence.
    README separately declares CC BY-SA 4.0 data and points to source-specific terms.
 4. [DnR v3 multilingual validation/test 3.0.0](https://zenodo.org/records/12658755):
    47.4 GB advertised compressed files; test 31.9 GB, validation 15.5 GB,
-   metadata 15.2 MB. No archives acquired. No integrity or leakage result claimed.
+   metadata 15.2 MB. Only the metadata archive was acquired and its published
+   MD5 checked, then SHA-256 recorded. No audio was acquired. No waveform
+   integrity or leakage result is claimed.
 
 These sources require separate provenance review. Public accessibility is not
 approval to redistribute a checkpoint or all upstream media. MD5 is a transfer
 checksum, not an authenticity guarantee. Record trusted SHA-256 before import.
 
-## Next research actions
+## Evidence and remaining actions
 
-- Compare PDF/source figures and supplementary material with the specification.
-- Prepare (but do not send without user instruction) author questions about
-  official code, checkpoint terms, exact padding, normalization and spatialization.
-- Audit source-corpus licenses and training mirror integrity before acquisition.
-- Validate candidate input/output channel behavior with actual safe inference.
-
-No authors contacted, no dataset downloaded, no training/quality tests run.
+See the [phase-00 packet](phase00/README.md) and [report](phase00/report.md).
+The metadata inspector found 6,000 train / 600 validation / 1,200 test scenes.
+Candidate test IDs and CSV hashes are recorded; reference audio is not frozen.
+Source-specific rights remain uncertain for selected corpora. Resolve per-event
+permissions before training and keep model redistribution blocked meanwhile.
+Author questions are prepared but unsent. No model inference or quality test ran.

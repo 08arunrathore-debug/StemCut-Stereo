@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "phase": "00",
+  "checked_on": "2026-12-06",
+  "status": "in_progress",
+  "acceptance_passed": false,
+  "criteria": [
+    {"id": "paper", "status": "passed", "evidence": "../model-specification.md", "detail": "Full v1 PDF and architecture figure reviewed; published facts and unknowns separated."},
+    {"id": "lawful-development-path", "status": "blocked", "evidence": "data-rights.md", "detail": "Per-event source permissions and artifact rights unresolved; no training corpus approved."},
+    {"id": "model-path", "status": "partial", "evidence": "research-decisions.json", "detail": "Independent reproduction preferred provisionally; author questions prepared but unsent."},
+    {"id": "fixed-evaluation-data", "status": "blocked", "evidence": "candidate-test-selection.json", "detail": "200 candidate identities hashed; no verified waveforms, leakage audit or licensed independent listening clips."},
+    {"id": "benchmark", "status": "partial", "evidence": "../benchmark-protocol.md", "detail": "Metric procedure specified; reference hardware and stereo thresholds require approval before freezing."},
+    {"id": "resources", "status": "partial", "evidence": "development-machine.json", "detail": "Development resources measured; quota, pilot budget and measured training throughput unavailable."},
+    {"id": "dependency-policy", "status": "partial", "evidence": "dependency-strategy.md", "detail": "Acquisition and packaging policy recorded; final binaries and transitive notices not yet audited."}
+  ]
+}
