@@ -1,0 +1,5666 @@
+{
+  "schema_version": 1,
+  "plan_sha256": "0c36c3b225efd179586273cccb3f8306e1ef1acc329831b3fa79ec24976be611",
+  "tasks": [
+    {
+      "id": "SC-00.01.1",
+      "title": "Retrieve the complete LiteCASS paper, version/date, figures, tables, supplementary material and author-provided links; retain source references.",
+      "depends_on": [],
+      "status": "in_progress",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [
+        "docs/research-foundation.md",
+        "docs/licensing-review.md",
+        "docs/benchmark-protocol.md"
+      ],
+      "blocker": "G00 unresolved: artifact, rights, architecture and frozen evaluation evidence.",
+      "next_action": "See Phase 00 report in IMPLEMENTATION_STATUS.md."
+    },
+    {
+      "id": "SC-00.01.2",
+      "title": "Extract the native sample rate, FFT size, hop, window, padding, subband mapping, channels, encoder/decoder depths, separable convolutions, mask application and reconstruction details.",
+      "depends_on": [],
+      "status": "in_progress",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [
+        "docs/research-foundation.md",
+        "docs/licensing-review.md",
+        "docs/benchmark-protocol.md"
+      ],
+      "blocker": "G00 unresolved: artifact, rights, architecture and frozen evaluation evidence.",
+      "next_action": "See Phase 00 report in IMPLEMENTATION_STATUS.md."
+    },
+    {
+      "id": "SC-00.01.3",
+      "title": "Extract training segment duration, batch size, optimizer, schedule, loss, augmentation, data splits and evaluation methodology where stated.",
+      "depends_on": [],
+      "status": "in_progress",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [
+        "docs/research-foundation.md",
+        "docs/licensing-review.md",
+        "docs/benchmark-protocol.md"
+      ],
+      "blocker": "G00 unresolved: artifact, rights, architecture and frozen evaluation evidence.",
+      "next_action": "See Phase 00 report in IMPLEMENTATION_STATUS.md."
+    },
+    {
+      "id": "SC-00.01.4",
+      "title": "Mark each field as published, author-confirmed, inferred, independently chosen or unknown; never fabricate values to complete the spec.",
+      "depends_on": [],
+      "status": "in_progress",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [
+        "docs/research-foundation.md",
+        "docs/licensing-review.md",
+        "docs/benchmark-protocol.md"
+      ],
+      "blocker": "G00 unresolved: artifact, rights, architecture and frozen evaluation evidence.",
+      "next_action": "See Phase 00 report in IMPLEMENTATION_STATUS.md."
+    },
+    {
+      "id": "SC-00.02.1",
+      "title": "Inspect official paper links, author repositories, model cards, releases and checksums; record date and exact identifiers.",
+      "depends_on": [],
+      "status": "in_progress",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [
+        "docs/research-foundation.md",
+        "docs/licensing-review.md",
+        "docs/benchmark-protocol.md"
+      ],
+      "blocker": "G00 unresolved: artifact, rights, architecture and frozen evaluation evidence.",
+      "next_action": "See Phase 00 report in IMPLEMENTATION_STATUS.md."
+    },
+    {
+      "id": "SC-00.02.2",
+      "title": "If missing, contact authors with concise questions on weights, implementation, hyperparameters and redistribution terms; do not block unrelated scaffolding indefinitely.",
+      "depends_on": [],
+      "status": "in_progress",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [
+        "docs/research-foundation.md",
+        "docs/licensing-review.md",
+        "docs/benchmark-protocol.md"
+      ],
+      "blocker": "G00 unresolved: artifact, rights, architecture and frozen evaluation evidence.",
+      "next_action": "See Phase 00 report in IMPLEMENTATION_STATUS.md."
+    },
+    {
+      "id": "SC-00.02.3",
+      "title": "Evaluate BandIt v2 or another compatible baseline for three-source stereo outputs, sample-rate requirements, memory, license and artifact safety.",
+      "depends_on": [],
+      "status": "in_progress",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [
+        "docs/research-foundation.md",
+        "docs/licensing-review.md",
+        "docs/benchmark-protocol.md"
+      ],
+      "blocker": "G00 unresolved: artifact, rights, architecture and frozen evaluation evidence.",
+      "next_action": "See Phase 00 report in IMPLEMENTATION_STATUS.md."
+    },
+    {
+      "id": "SC-00.02.4",
+      "title": "Record decision Path A, B or C; if only a development-use model exists, distinguish development permission from distribution permission.",
+      "depends_on": [],
+      "status": "in_progress",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [
+        "docs/research-foundation.md",
+        "docs/licensing-review.md",
+        "docs/benchmark-protocol.md"
+      ],
+      "blocker": "G00 unresolved: artifact, rights, architecture and frozen evaluation evidence.",
+      "next_action": "See Phase 00 report in IMPLEMENTATION_STATUS.md."
+    },
+    {
+      "id": "SC-00.03.1",
+      "title": "Enumerate DnR v3 splits, upstream component corpora, generation code, evaluation mixtures and source-specific terms; verify version and mirrors.",
+      "depends_on": [],
+      "status": "in_progress",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [
+        "docs/research-foundation.md",
+        "docs/licensing-review.md",
+        "docs/benchmark-protocol.md"
+      ],
+      "blocker": "G00 unresolved: artifact, rights, architecture and frozen evaluation evidence.",
+      "next_action": "See Phase 00 report in IMPLEMENTATION_STATUS.md."
+    },
+    {
+      "id": "SC-00.03.2",
+      "title": "Evaluate permissions for copying, training, modifications, evaluation, attribution and redistribution separately for each asset.",
+      "depends_on": [],
+      "status": "in_progress",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [
+        "docs/research-foundation.md",
+        "docs/licensing-review.md",
+        "docs/benchmark-protocol.md"
+      ],
+      "blocker": "G00 unresolved: artifact, rights, architecture and frozen evaluation evidence.",
+      "next_action": "See Phase 00 report in IMPLEMENTATION_STATUS.md."
+    },
+    {
+      "id": "SC-00.03.3",
+      "title": "Document whether trained weights may be redistributed; seek qualified licensing review where unclear. Do not assume that dataset license automatically determines weight license.",
+      "depends_on": [],
+      "status": "in_progress",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [
+        "docs/research-foundation.md",
+        "docs/licensing-review.md",
+        "docs/benchmark-protocol.md"
+      ],
+      "blocker": "G00 unresolved: artifact, rights, architecture and frozen evaluation evidence.",
+      "next_action": "See Phase 00 report in IMPLEMENTATION_STATUS.md."
+    },
+    {
+      "id": "SC-00.03.4",
+      "title": "Record approved/not-approved/uncertain status, source URL, license file, version, date and obligations for each asset; quarantine unknown rights.",
+      "depends_on": [],
+      "status": "in_progress",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [
+        "docs/research-foundation.md",
+        "docs/licensing-review.md",
+        "docs/benchmark-protocol.md"
+      ],
+      "blocker": "G00 unresolved: artifact, rights, architecture and frozen evaluation evidence.",
+      "next_action": "See Phase 00 report in IMPLEMENTATION_STATUS.md."
+    },
+    {
+      "id": "SC-00.04.1",
+      "title": "Select FFmpeg build configuration; inspect enabled components, licenses and codec distribution constraints.",
+      "depends_on": [],
+      "status": "in_progress",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [
+        "docs/research-foundation.md",
+        "docs/licensing-review.md",
+        "docs/benchmark-protocol.md"
+      ],
+      "blocker": "G00 unresolved: artifact, rights, architecture and frozen evaluation evidence.",
+      "next_action": "See Phase 00 report in IMPLEMENTATION_STATUS.md."
+    },
+    {
+      "id": "SC-00.04.2",
+      "title": "Review Qt/PySide6, ONNX Runtime, NumPy/SciPy, PortAudio, PyInstaller and transitive notices; select license-compliant packaging strategy.",
+      "depends_on": [],
+      "status": "in_progress",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [
+        "docs/research-foundation.md",
+        "docs/licensing-review.md",
+        "docs/benchmark-protocol.md"
+      ],
+      "blocker": "G00 unresolved: artifact, rights, architecture and frozen evaluation evidence.",
+      "next_action": "See Phase 00 report in IMPLEMENTATION_STATUS.md."
+    },
+    {
+      "id": "SC-00.04.3",
+      "title": "Decide project source-code license with owner; avoid implying third-party assets are covered by it.",
+      "depends_on": [],
+      "status": "in_progress",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [
+        "docs/research-foundation.md",
+        "docs/licensing-review.md",
+        "docs/benchmark-protocol.md"
+      ],
+      "blocker": "G00 unresolved: artifact, rights, architecture and frozen evaluation evidence.",
+      "next_action": "See Phase 00 report in IMPLEMENTATION_STATUS.md."
+    },
+    {
+      "id": "SC-00.04.4",
+      "title": "Document acquisition method, model checksum mechanism, third-party notices and distribution restrictions.",
+      "depends_on": [],
+      "status": "in_progress",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [
+        "docs/research-foundation.md",
+        "docs/licensing-review.md",
+        "docs/benchmark-protocol.md"
+      ],
+      "blocker": "G00 unresolved: artifact, rights, architecture and frozen evaluation evidence.",
+      "next_action": "See Phase 00 report in IMPLEMENTATION_STATUS.md."
+    },
+    {
+      "id": "SC-00.05.1",
+      "title": "Define reference consumer CPUs (one minimum-class and one recommended-class system), OS, RAM, power mode and thread counts.",
+      "depends_on": [],
+      "status": "in_progress",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [
+        "docs/research-foundation.md",
+        "docs/licensing-review.md",
+        "docs/benchmark-protocol.md"
+      ],
+      "blocker": "G00 unresolved: artifact, rights, architecture and frozen evaluation evidence.",
+      "next_action": "See Phase 00 report in IMPLEMENTATION_STATUS.md."
+    },
+    {
+      "id": "SC-00.05.2",
+      "title": "Freeze held-out clean reference mixtures and independent real-world licensed listening clips; define scoring and per-stem reporting before tuning.",
+      "depends_on": [],
+      "status": "in_progress",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [
+        "docs/research-foundation.md",
+        "docs/licensing-review.md",
+        "docs/benchmark-protocol.md"
+      ],
+      "blocker": "G00 unresolved: artifact, rights, architecture and frozen evaluation evidence.",
+      "next_action": "See Phase 00 report in IMPLEMENTATION_STATUS.md."
+    },
+    {
+      "id": "SC-00.05.3",
+      "title": "Define SI-SDR/SI-SDRi conventions, silence exclusion rules, stereo metrics, RTF measurement and end-to-end resource measurement.",
+      "depends_on": [],
+      "status": "in_progress",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [
+        "docs/research-foundation.md",
+        "docs/licensing-review.md",
+        "docs/benchmark-protocol.md"
+      ],
+      "blocker": "G00 unresolved: artifact, rights, architecture and frozen evaluation evidence.",
+      "next_action": "See Phase 00 report in IMPLEMENTATION_STATUS.md."
+    },
+    {
+      "id": "SC-00.05.4",
+      "title": "Define candidate acceptance thresholds from section E and document the rationale; revisions require explicit owner approval and comparison against original thresholds.",
+      "depends_on": [],
+      "status": "in_progress",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [
+        "docs/research-foundation.md",
+        "docs/licensing-review.md",
+        "docs/benchmark-protocol.md"
+      ],
+      "blocker": "G00 unresolved: artifact, rights, architecture and frozen evaluation evidence.",
+      "next_action": "See Phase 00 report in IMPLEMENTATION_STATUS.md."
+    },
+    {
+      "id": "SC-00.06.1",
+      "title": "Measure available disk, GPU type/VRAM, internet bandwidth and quota; estimate archive/extraction/storage overhead.",
+      "depends_on": [],
+      "status": "in_progress",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [
+        "docs/research-foundation.md",
+        "docs/licensing-review.md",
+        "docs/benchmark-protocol.md"
+      ],
+      "blocker": "G00 unresolved: artifact, rights, architecture and frozen evaluation evidence.",
+      "next_action": "See Phase 00 report in IMPLEMENTATION_STATUS.md."
+    },
+    {
+      "id": "SC-00.06.2",
+      "title": "Approve small pilot compute budget before full training; estimate full GPU hours only from observed throughput.",
+      "depends_on": [],
+      "status": "in_progress",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [
+        "docs/research-foundation.md",
+        "docs/licensing-review.md",
+        "docs/benchmark-protocol.md"
+      ],
+      "blocker": "G00 unresolved: artifact, rights, architecture and frozen evaluation evidence.",
+      "next_action": "See Phase 00 report in IMPLEMENTATION_STATUS.md."
+    },
+    {
+      "id": "SC-00.06.3",
+      "title": "Record fallback if checkpoint, rights, training or quality gates fail: research-only build, compatible validated alternative or pause release.",
+      "depends_on": [],
+      "status": "in_progress",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [
+        "docs/research-foundation.md",
+        "docs/licensing-review.md",
+        "docs/benchmark-protocol.md"
+      ],
+      "blocker": "G00 unresolved: artifact, rights, architecture and frozen evaluation evidence.",
+      "next_action": "See Phase 00 report in IMPLEMENTATION_STATUS.md."
+    },
+    {
+      "id": "SC-01.01.1",
+      "title": "Initialize approved repository, `src` layout, package metadata, README, changelog, contribution/security policy and ignore rules.",
+      "depends_on": [
+        "G00"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-01.01.2",
+      "title": "Create issue/PR templates and `IMPLEMENTATION_STATUS.md` with task IDs and evidence fields.",
+      "depends_on": [
+        "G00"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-01.01.3",
+      "title": "Add license placeholders only until owner approval; add actual third-party notices from Phase 00.",
+      "depends_on": [
+        "G00"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-01.01.4",
+      "title": "Protect generated, private or large data paths from accidental commit; add secret and artifact-size checks.",
+      "depends_on": [
+        "G00"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-01.02.1",
+      "title": "Select a supported Python patch release compatible with PyTorch, ONNX Runtime, Qt and packaging; pin interpreter version.",
+      "depends_on": [
+        "G00"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-01.02.2",
+      "title": "Configure `uv` and dependency groups `core`, `desktop`, `train`, `dev`; provide platform-specific optional GPU packages without installing them by default.",
+      "depends_on": [
+        "G00"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-01.02.3",
+      "title": "Lock dependencies and document clean installation, update and rollback commands.",
+      "depends_on": [
+        "G00"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-01.02.4",
+      "title": "Detect FFmpeg/FFprobe and audio device availability; show actionable missing-dependency errors rather than silent fallback.",
+      "depends_on": [
+        "G00"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-01.03.1",
+      "title": "Implement `AudioSpec`, `MediaStream`, `ModelManifest`, `SeparationRequest`, `StemSet`, `ExportRequest`, `JobProgress` and validated settings.",
+      "depends_on": [
+        "G00"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-01.03.2",
+      "title": "Define model backend protocol, filesystem abstraction, job/event protocol, cancellation token and typed error taxonomy.",
+      "depends_on": [
+        "G00"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-01.03.3",
+      "title": "Validate channel count, shape, finite values, stem ordering, sample rates, IDs and versions at module boundaries.",
+      "depends_on": [
+        "G00"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-01.03.4",
+      "title": "Add contract tests for invalid data, arbitrary lengths, unknown fields, serialization and future schema handling.",
+      "depends_on": [
+        "G00"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-01.04.1",
+      "title": "Implement platform-aware application/cache/data directories and controlled temporary directories.",
+      "depends_on": [
+        "G00"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-01.04.2",
+      "title": "Implement local structured logs, redaction, error mapping and optional diagnostic export.",
+      "depends_on": [
+        "G00"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-01.04.3",
+      "title": "Add CLI entry point (`stemcut --help`, `--version`, `doctor`) and Qt bootstrap without pretending to process audio yet.",
+      "depends_on": [
+        "G00"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-01.04.4",
+      "title": "Add environment checks for runtime version, dependency version, writable directories, model availability and device capabilities.",
+      "depends_on": [
+        "G00"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-01.05.1",
+      "title": "Configure Ruff, MyPy, Pytest, Hypothesis, coverage and pre-commit.",
+      "depends_on": [
+        "G00"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-01.05.2",
+      "title": "Set deterministic random seeds for test fixtures; distinguish unit mocks from real runtime tests.",
+      "depends_on": [
+        "G00"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-01.05.3",
+      "title": "Configure CI for Linux, Windows and macOS; use OS-specific dependency setup and test skip reasons.",
+      "depends_on": [
+        "G00"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-01.05.4",
+      "title": "Add dependency/security audit, artifact checks, and automated test result uploads; no release secrets for untrusted PRs.",
+      "depends_on": [
+        "G00"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-02.01.1",
+      "title": "Implement resumable acquisition manifest with source URL, release version, expected hash/size, license and required free space.",
+      "depends_on": [
+        "G01"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-02.01.2",
+      "title": "Confirm DnR v3 training mirror; supplied research marks the Zenodo multilingual training archive corrupted. Use recommended mirror only after verifying current integrity.",
+      "depends_on": [
+        "G01"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-02.01.3",
+      "title": "Implement bounded extraction, path-traversal prevention, checksum verification and failure cleanup.",
+      "depends_on": [
+        "G01"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-02.01.4",
+      "title": "Inventory missing/corrupt files; never silently skip data and claim complete acquisition.",
+      "depends_on": [
+        "G01"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-02.02.1",
+      "title": "Probe audio properties, speaker/language IDs where provided, scene/source identifiers, licenses and duration.",
+      "depends_on": [
+        "G01"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-02.02.2",
+      "title": "Index dialogue, music and effects; track vocal music and speech-like effects distinctly when metadata allows.",
+      "depends_on": [
+        "G01"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-02.02.3",
+      "title": "Detect duplicates and near-duplicate source identities; flag mixed or mislabeled source files for review.",
+      "depends_on": [
+        "G01"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-02.02.4",
+      "title": "Export dataset inventory with counts, duration, channel/rate distribution and rights exclusions.",
+      "depends_on": [
+        "G01"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-02.03.1",
+      "title": "Assign grouped splits by source recording, speaker/music track/scene as applicable before creating augmented mixtures.",
+      "depends_on": [
+        "G01"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-02.03.2",
+      "title": "Retain official evaluation split where required; do not reuse evaluation references for training or tuning.",
+      "depends_on": [
+        "G01"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-02.03.3",
+      "title": "Hash split manifests and run exact/near-duplicate checks across partitions.",
+      "depends_on": [
+        "G01"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-02.03.4",
+      "title": "Freeze test split and ensure training code cannot access it by default.",
+      "depends_on": [
+        "G01"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-02.04.1",
+      "title": "Decode/resample authorized sources at model-native rate using one consistent signal convention.",
+      "depends_on": [
+        "G01"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-02.04.2",
+      "title": "Implement configurable stereo panning, inter-channel gain/delay, room response, reverberation and loudness distributions, matching paper methodology where known.",
+      "depends_on": [
+        "G01"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-02.04.3",
+      "title": "Preserve true stereo sources where licensed and suitable; do not discard spatial cues with an accidental mono conversion.",
+      "depends_on": [
+        "G01"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-02.04.4",
+      "title": "Construct mixture as sum of aligned stems; apply shared amplitude/loudness transformations consistently to mixture and targets.",
+      "depends_on": [
+        "G01"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-02.04.5",
+      "title": "Generate overlap, silent regions, absent-source, quiet speech, crowd, dense effects and vocal-music scenarios; preserve labels and seed.",
+      "depends_on": [
+        "G01"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-02.05.1",
+      "title": "Implement lazy segment sampling from indexed files, deterministic worker seeds, train-only augmentation and bounded caching.",
+      "depends_on": [
+        "G01"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-02.05.2",
+      "title": "Implement aligned cropping/padding, batch collation and masks for variable lengths according to model contract.",
+      "depends_on": [
+        "G01"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-02.05.3",
+      "title": "Verify throughput under realistic disk/worker settings; avoid entire archive loading into RAM.",
+      "depends_on": [
+        "G01"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-02.05.4",
+      "title": "Record dataset fingerprint and sampling configuration in every experiment.",
+      "depends_on": [
+        "G01"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-02.06.1",
+      "title": "Test channel and sample alignment, finite values, mixture consistency, deterministic seed and no unauthorized files.",
+      "depends_on": [
+        "G01"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-02.06.2",
+      "title": "Inspect actual examples by listening and checking channel correlation, clipping and label quality.",
+      "depends_on": [
+        "G01"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-02.06.3",
+      "title": "Build at least 200 varied held-out scenes as proposed evaluation minimum; define subgroup counts and missing-source scoring policy.",
+      "depends_on": [
+        "G01"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-02.06.4",
+      "title": "Create separately licensed real-world listening set and small synthetic CI fixtures; no training/test cross-use.",
+      "depends_on": [
+        "G01"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-03.01.1",
+      "title": "Implement stereo STFT/ISTFT using explicitly declared FFT, hop, window, centering and padding; use model-native sample rate.",
+      "depends_on": [
+        "G02"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-03.01.2",
+      "title": "Implement reversible subband rearrangement including non-divisible frequency-bin behavior and exact shape mapping.",
+      "depends_on": [
+        "G02"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-03.01.3",
+      "title": "Verify identity reconstruction, length restoration and complex phase handling across random input lengths, short clips and silence.",
+      "depends_on": [
+        "G02"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-03.01.4",
+      "title": "Record numerical tolerance and actual measured reconstruction errors in tests.",
+      "depends_on": [
+        "G02"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-03.02.1",
+      "title": "Implement encoder/decoder blocks, separable convolutions, skip connections, normalization and activation per spec.",
+      "depends_on": [
+        "G02"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-03.02.2",
+      "title": "Implement padding/cropping and stride behavior; retain exact temporal/frequency dimensionality at decoder output.",
+      "depends_on": [
+        "G02"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-03.02.3",
+      "title": "Validate forward/backward gradients, train/eval modes and mixed precision support.",
+      "depends_on": [
+        "G02"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-03.02.4",
+      "title": "Derive parameter count and MACs using documented counting convention; compare to published K8 numbers without manipulating counts.",
+      "depends_on": [
+        "G02"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-03.03.1",
+      "title": "Implement stage one input representation and output masks exactly as verified or mark independent design deviations.",
+      "depends_on": [
+        "G02"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-03.03.2",
+      "title": "Estimate dialogue and non-dialogue residual; specify whether residual is independently predicted or mixture subtraction.",
+      "depends_on": [
+        "G02"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-03.03.3",
+      "title": "Validate spectral/time-domain mask application, shape and channel behavior; test absent dialogue and dialogue-only input.",
+      "depends_on": [
+        "G02"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-03.04.1",
+      "title": "Implement stage two input derived from predicted non-dialogue; ensure training matches inference conditions.",
+      "depends_on": [
+        "G02"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-03.04.2",
+      "title": "Produce music and effects estimates and reconstruct all three stereo stems.",
+      "depends_on": [
+        "G02"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-03.04.3",
+      "title": "Validate canonical output ordering, lengths and finite values; no duplicated stems, placeholder silence or source passthrough disguised as separation.",
+      "depends_on": [
+        "G02"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-03.04.4",
+      "title": "Implement optional mixture consistency only as an experiment; measure bleed and quality before enabling.",
+      "depends_on": [
+        "G02"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-03.05.1",
+      "title": "Confirm the paper's waveform L1 objective and exact weighting; implement as baseline.",
+      "depends_on": [
+        "G02"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-03.05.2",
+      "title": "Add optional spectral, stereo and consistency objectives behind explicit config flags; baseline remains reproducible.",
+      "depends_on": [
+        "G02"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-03.05.3",
+      "title": "Verify finite gradients, missing-source handling and stable reduction over channels, stems and masks.",
+      "depends_on": [
+        "G02"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-03.05.4",
+      "title": "Record loss coefficients and any architecture deviations in experiment metadata.",
+      "depends_on": [
+        "G02"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-03.06.1",
+      "title": "Test single and batched forwards, backwards, supported lengths, silence, mono duplication and asymmetric stereo examples.",
+      "depends_on": [
+        "G02"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-03.06.2",
+      "title": "Overfit a small reference dataset and compare predictions with known stems; measure learning rather than only loss plumbing.",
+      "depends_on": [
+        "G02"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-03.06.3",
+      "title": "Verify serialization round trip and restored predictions with a safe state dictionary or approved format.",
+      "depends_on": [
+        "G02"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-03.06.4",
+      "title": "Profile one forward/backward pass and estimate activation memory; document deviations from the paper's complexity.",
+      "depends_on": [
+        "G02"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-04.01.1",
+      "title": "Define validated YAML config for architecture, data, native sample rate, segment length, optimizer, schedule, precision, seed, devices, gradient clipping and losses.",
+      "depends_on": [
+        "G03"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-04.01.2",
+      "title": "Implement training/validation loops, gradient accumulation, precision/scaler logic, metrics and checkpoint best-selection.",
+      "depends_on": [
+        "G03"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-04.01.3",
+      "title": "Log per-stem losses and metrics, learning rate, step time, GPU/RAM, epochs and data fingerprint without raw private audio.",
+      "depends_on": [
+        "G03"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-04.01.4",
+      "title": "Use device-aware fallback for development; never assume free hosted GPU quotas will sustain full training.",
+      "depends_on": [
+        "G03"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-04.02.1",
+      "title": "Persist model state, optimizer/scheduler/scaler state, epoch/step, seeds and config/data/commit fingerprints.",
+      "depends_on": [
+        "G03"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-04.02.2",
+      "title": "Write checkpoints atomically with integrity hashes and retention policy; isolate trusted training-only checkpoint formats.",
+      "depends_on": [
+        "G03"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-04.02.3",
+      "title": "Implement resume and compare interrupted versus uninterrupted run within documented determinism tolerance.",
+      "depends_on": [
+        "G03"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-04.02.4",
+      "title": "Implement weight export without untrusted executable serialization; document which artifacts are permitted in runtime.",
+      "depends_on": [
+        "G03"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-04.03.1",
+      "title": "Train a small pilot on selected GPU using approved data and compare loader utilization, memory, samples/sec and step latency.",
+      "depends_on": [
+        "G03"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-04.03.2",
+      "title": "Estimate full training GPU hours, storage and cost from actual pilot; record quota interruptions and budget cap.",
+      "depends_on": [
+        "G03"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-04.03.3",
+      "title": "Establish target batch size and worker count from measured resource constraints; get approval before paid compute.",
+      "depends_on": [
+        "G03"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-04.04.1",
+      "title": "Run controlled tiny-set experiment T1 and small-data experiment T2; resolve numerical/learning issues before scaling.",
+      "depends_on": [
+        "G03"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-04.04.2",
+      "title": "Train baseline T3 on development split, compare a compatible reference model using validation data only.",
+      "depends_on": [
+        "G03"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-04.04.3",
+      "title": "Scale to authorized multilingual data T4; monitor per-stem metrics and overfitting; retain reproducible config.",
+      "depends_on": [
+        "G03"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-04.04.4",
+      "title": "Run stereo/difficult-scene experiments T5 and optional fine-tuning T6; ablate changes individually.",
+      "depends_on": [
+        "G03"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-04.04.5",
+      "title": "Freeze T7 best validation checkpoint and all associated manifests; never select by held-out test performance.",
+      "depends_on": [
+        "G03"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-04.05.1",
+      "title": "Document training data versions/rights, architecture variant, preprocessing, training configuration and observed limitations.",
+      "depends_on": [
+        "G03"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-04.05.2",
+      "title": "Record SHA-256, size, runtime compatibility, commit and date; mark model status candidate/approved/rejected/revoked.",
+      "depends_on": [
+        "G03"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-04.05.3",
+      "title": "Document the legal distribution path and permission status separately from technical quality.",
+      "depends_on": [
+        "G03"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-04.05.4",
+      "title": "Store large checkpoint in an approved artifact location; no secrets, private training clips or unrestricted user media in Git.",
+      "depends_on": [
+        "G03"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-05.01.1",
+      "title": "Load frozen benchmark manifest, reference stems, model hash and processing config; reject changed split or unsupported reference layout.",
+      "depends_on": [
+        "G04"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-05.01.2",
+      "title": "Implement SI-SDR and SI-SDR improvement per stem/channel using a documented aggregation convention; handle silent reference segments explicitly.",
+      "depends_on": [
+        "G04"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-05.01.3",
+      "title": "Compute speech intelligibility metric (STOI where appropriate), spectral artifacts/bleed proxies, reconstruction error and clipping; label proxy limitations.",
+      "depends_on": [
+        "G04"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-05.01.4",
+      "title": "Compare against original mixture and approved reference backend; report per-scene and per-stem results, counts, medians, tails and failure cases.",
+      "depends_on": [
+        "G04"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-05.02.1",
+      "title": "Implement ILD, ITD and inter-channel coherence comparisons on valid regions, with reference definitions and documented windows.",
+      "depends_on": [
+        "G04"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-05.02.2",
+      "title": "Test panned speech, asymmetric effects, wide music and correlated/uncorrelated stereo signals.",
+      "depends_on": [
+        "G04"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-05.02.3",
+      "title": "Quantify stereo-image drift and residual bleed; define tolerance based on benchmark and listening results before release.",
+      "depends_on": [
+        "G04"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-05.03.1",
+      "title": "Measure cold start, warm inference, end-to-end time, RTF, peak process-tree RAM, disk use and model bytes on declared hardware.",
+      "depends_on": [
+        "G04"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-05.03.2",
+      "title": "Measure different clip lengths, thread counts and device types; use warm-up and repeated runs, report median and tails.",
+      "depends_on": [
+        "G04"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-05.03.3",
+      "title": "Separate decode/resample/STFT/inference/reconstruction/export costs; never compare end-to-end against paper-only inference without labeling.",
+      "depends_on": [
+        "G04"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-05.03.4",
+      "title": "Record environment (CPU model, cores, RAM, OS, runtime version, thread count, energy mode, model hash).",
+      "depends_on": [
+        "G04"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-05.04.1",
+      "title": "Select rights-cleared examples with overlapping dialogue/music, vocal music, quiet speech, multiple speakers, crowds, action, hard-panned sounds and compression.",
+      "depends_on": [
+        "G04"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-05.04.2",
+      "title": "Randomize/blind candidate versions and level-match previews without altering export data; evaluate dialogue clarity, bleed, missing content, musical artifacts and stereo damage.",
+      "depends_on": [
+        "G04"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-05.04.3",
+      "title": "Record ratings and representative examples; get feedback from editors on M&E usefulness and actual editing tasks.",
+      "depends_on": [
+        "G04"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-05.04.4",
+      "title": "Group failures by source category; route retraining improvements to validation split, not repeated tuning on test set.",
+      "depends_on": [
+        "G04"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-05.05.1",
+      "title": "Compare results with initial/release thresholds in section E, reporting failures for each stem independently.",
+      "depends_on": [
+        "G04"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-05.05.2",
+      "title": "Decide accept for integration, retrain or stop; do not use strong average to conceal weak music/effects output.",
+      "depends_on": [
+        "G04"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-05.05.3",
+      "title": "Store JSON/CSV metrics, benchmark charts, logs, model card update and actual sample provenance.",
+      "depends_on": [
+        "G04"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-06.01.1",
+      "title": "Load trusted checkpoint in controlled training environment and switch to evaluation mode.",
+      "depends_on": [
+        "G05"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-06.01.2",
+      "title": "Determine export boundary, opset, dynamic axes/fixed chunk strategy and supported CPU operators from actual library versions.",
+      "depends_on": [
+        "G05"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-06.01.3",
+      "title": "Export STFT/ISTFT internally only if supported and verified; otherwise keep DSP outside ONNX with exact equivalence.",
+      "depends_on": [
+        "G05"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-06.01.4",
+      "title": "Run ONNX checker, inspect model graph, reject unknown custom/external operations unless explicitly approved and secured.",
+      "depends_on": [
+        "G05"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-06.02.1",
+      "title": "Run PyTorch and ONNX on identical fixed fixtures, seeds and preprocessing; compare outputs and per-stem quality with recorded tolerances.",
+      "depends_on": [
+        "G05"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-06.02.2",
+      "title": "Test lengths, batch shape, silence, missing sources, asymmetric stereo and chunk boundaries.",
+      "depends_on": [
+        "G05"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-06.02.3",
+      "title": "Re-run fixed quality subset and full gate where required; detect export-specific artifacts or stereo regressions.",
+      "depends_on": [
+        "G05"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-06.02.4",
+      "title": "Record exact runtime versions, opset and artifact hash; never accept conversion based only on successful export.",
+      "depends_on": [
+        "G05"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-06.03.1",
+      "title": "Implement ONNX session lifecycle, explicit execution provider selection, input/output metadata checks and canonical result adapter.",
+      "depends_on": [
+        "G05"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-06.03.2",
+      "title": "Implement provider capability discovery; default CPU; optional GPU selection only when validated and installed.",
+      "depends_on": [
+        "G05"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-06.03.3",
+      "title": "Control intra/inter-op threads and session reuse; avoid oversubscription with concurrent jobs and UI playback.",
+      "depends_on": [
+        "G05"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-06.03.4",
+      "title": "Return typed errors for invalid model, unsupported operator/provider, out-of-memory and cancelled request.",
+      "depends_on": [
+        "G05"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-06.04.1",
+      "title": "Benchmark graph optimization levels, thread counts, chunk/hop sizes and memory reuse on reference CPU.",
+      "depends_on": [
+        "G05"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-06.04.2",
+      "title": "Reduce needless copies and preallocate bounded buffers; profile peak process-tree RAM.",
+      "depends_on": [
+        "G05"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-06.04.3",
+      "title": "Evaluate INT8 quantization using authorized calibration samples where required; compare FP32 vs INT8 quality, stereo and latency.",
+      "depends_on": [
+        "G05"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-06.04.4",
+      "title": "Keep quantized variant only if measured benefits meet a predeclared quality tolerance. Otherwise ship FP32.",
+      "depends_on": [
+        "G05"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-06.05.1",
+      "title": "Define registry fields: ID/version, architecture/variant, artifact format, SHA-256, file size, license, native rate, input/output names, shapes, stem order, chunk constraints, preprocessing, opset, supported providers, benchmark reference and approved status.",
+      "depends_on": [
+        "G05"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-06.05.2",
+      "title": "Implement trusted manifest signature/hash checking before model activation; validate model external-data paths and file size limits.",
+      "depends_on": [
+        "G05"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-06.05.3",
+      "title": "Support explicit bundled or local-import model installation; verify license and artifact integrity, never auto-execute model code.",
+      "depends_on": [
+        "G05"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-06.05.4",
+      "title": "Support safe model switching, version pinning per project, rollback and revocation without breaking offline users unexpectedly.",
+      "depends_on": [
+        "G05"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-07.01.1",
+      "title": "Invoke verified FFprobe through an argument-array subprocess, local path only, timeout, restricted protocols and bounded output; parse validated JSON.",
+      "depends_on": [
+        "G06"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-07.01.2",
+      "title": "Collect stream indexes, codec names, rate, channels/layout, duration, container/timebase, start timestamp, language/default disposition and video metadata; handle missing/estimated duration.",
+      "depends_on": [
+        "G06"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-07.01.3",
+      "title": "Detect no-audio files, encrypted/unsupported files, truncated headers, mislabeled extensions and attached-cover-art streams; report typed actionable errors.",
+      "depends_on": [
+        "G06"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-07.01.4",
+      "title": "Enumerate selectable audio streams without automatically assuming the first stream is the intended one. Preserve source path, stream mapping and offset metadata.",
+      "depends_on": [
+        "G06"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-07.02.1",
+      "title": "Check file readability, output directory permissions, existing exports, symlink/path policy and model compatibility before launching decode.",
+      "depends_on": [
+        "G06"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-07.02.2",
+      "title": "Estimate decoded PCM, three-stem cache, overlap buffers, temporary exports and free-space reserve; enforce configurable conservative limits when duration is unknown.",
+      "depends_on": [
+        "G06"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-07.02.3",
+      "title": "Handle supported mono conversion and explicit multichannel downmix with documented channel coefficients; reject unsupported channel layouts with explanation.",
+      "depends_on": [
+        "G06"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-07.02.4",
+      "title": "Check cancellation before starting subprocesses; retain original files read-only and prevent input/output collision.",
+      "depends_on": [
+        "G06"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-07.03.1",
+      "title": "Construct FFmpeg command using explicit stream mapping, PCM float32 target and safe local protocols; avoid shell execution and user-supplied arbitrary arguments.",
+      "depends_on": [
+        "G06"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-07.03.2",
+      "title": "Decode incrementally to bounded buffers or temporary/memory-mapped files; enforce output byte/sample limits independent of unreliable duration metadata.",
+      "depends_on": [
+        "G06"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-07.03.3",
+      "title": "Track source timeline, initial offsets, gap/discontinuity policy, encoder priming and actual decoded sample count. Avoid treating container duration as exact samples.",
+      "depends_on": [
+        "G06"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-07.03.4",
+      "title": "Read stderr without deadlock, retain bounded diagnostics, kill process tree on cancellation/timeout and clean only owned temp paths.",
+      "depends_on": [
+        "G06"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-07.04.1",
+      "title": "Implement band-limited resampling with explicit input/model rates, rational sample mapping and deterministic length rounding; preserve stereo pair alignment.",
+      "depends_on": [
+        "G06"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-07.04.2",
+      "title": "Handle streaming filter context across boundaries; verify no drift or dropped tail samples against offline reference.",
+      "depends_on": [
+        "G06"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-07.04.3",
+      "title": "Apply model-required normalization jointly across mixture channels and preserve inverse scaling parameters. Do not independently normalize estimated stems.",
+      "depends_on": [
+        "G06"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-07.04.4",
+      "title": "Test silence, near-zero signals, clipped source, DC bias, extreme amplitude and multiple source rates without division by zero or unexpected clipping.",
+      "depends_on": [
+        "G06"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-07.05.1",
+      "title": "Read model manifest for chunk length, receptive-field context, required hop/alignment and valid input shape; choose validated overlap policy.",
+      "depends_on": [
+        "G06"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-07.05.2",
+      "title": "Generate deterministic starts/ends with padding at first/last chunk; handle shorter-than-one-chunk and non-divisible lengths.",
+      "depends_on": [
+        "G06"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-07.05.3",
+      "title": "Submit bounded batches to model backend and validate all three returned stems for shape, finiteness, order and expected duration.",
+      "depends_on": [
+        "G06"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-07.05.4",
+      "title": "Emit monotonic stage/chunk progress, cancellation checks and measured ETA; avoid accumulating entire audio or predictions in RAM.",
+      "depends_on": [
+        "G06"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-07.06.1",
+      "title": "Apply suitable weights to overlapping valid regions, accumulate each stem and denominator consistently, and handle edges with nonzero weight coverage.",
+      "depends_on": [
+        "G06"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-07.06.2",
+      "title": "Normalize by summed weights, discard padding/context correctly, restore shared amplitude scaling and exact model-domain length.",
+      "depends_on": [
+        "G06"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-07.06.3",
+      "title": "Resample all three estimates to output rate using common mapping; trim/pad deterministically according to selected stream timing.",
+      "depends_on": [
+        "G06"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-07.06.4",
+      "title": "Evaluate seam artifacts against whole-clip inference where feasible; test boundary transients, quiet passages and long sequences. Treat optional mixture-consistency correction as a benchmarked variant only.",
+      "depends_on": [
+        "G06"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-07.07.1",
+      "title": "Write stems to per-job staging directory, initially float32 or validated lossless internal format; choose RF64/FLAC/split strategy before classic WAV size limits are exceeded.",
+      "depends_on": [
+        "G06"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-07.07.2",
+      "title": "Verify all outputs are readable, exactly three expected stems, finite, common rate/channels/sample count and correct time mapping. Measure peaks and flag anomalies rather than blindly normalizing.",
+      "depends_on": [
+        "G06"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-07.07.3",
+      "title": "Record checksums, model version/hash, source metadata, processing config, quality warnings and durations in a result manifest.",
+      "depends_on": [
+        "G06"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-07.07.4",
+      "title": "Publish final files only after validation, using atomic same-filesystem rename or safe staged commit; clean up partial outputs and recover interrupted commit state.",
+      "depends_on": [
+        "G06"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-07.08.1",
+      "title": "Implement `inspect_media`, `prepare_media`, `separate`, `validate_stems` and `publish_result` service calls with shared typed events and error taxonomy.",
+      "depends_on": [
+        "G06"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-07.08.2",
+      "title": "Keep engine independent from CLI/Qt/SQLite implementation; expose cancellation and staging lifecycle through interfaces.",
+      "depends_on": [
+        "G06"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-07.08.3",
+      "title": "Integrate real approved ONNX backend and actual FFmpeg executable in integration tests; test model and codec unavailability separately.",
+      "depends_on": [
+        "G06"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-07.08.4",
+      "title": "Process sub-second, short, hour-long and multi-hour media; measure peak memory/disk and confirm cancellation, exact sample alignment and non-modification of sources.",
+      "depends_on": [
+        "G06"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-08.01.1",
+      "title": "Add `inspect`, `separate`, `mix`, `batch`, `benchmark`, `models list`, `models verify`, `models install` and `doctor` commands; validate arguments and provide help examples.",
+      "depends_on": [
+        "G07"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-08.01.2",
+      "title": "Implement explicit `--model`, `--device`, `--stream`, `--output`, `--sample-rate`, `--threads`, `--overwrite`, `--json` options with documented precedence and safe defaults.",
+      "depends_on": [
+        "G07"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-08.01.3",
+      "title": "Distinguish normal progress on stderr from machine-readable stdout JSON; use stable exit codes for invalid input, missing model, processing failure, cancellation and resource limits.",
+      "depends_on": [
+        "G07"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-08.01.4",
+      "title": "Support Unicode/spaces in paths, current directory, custom output directory and read-only source media.",
+      "depends_on": [
+        "G07"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-08.02.1",
+      "title": "Connect command parsing to the public processing service, model registry and validated runtime; do not introduce a second implementation.",
+      "depends_on": [
+        "G07"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-08.02.2",
+      "title": "Write three validated stems plus project/result report and preserve source mapping.",
+      "depends_on": [
+        "G07"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-08.02.3",
+      "title": "Handle Ctrl-C safely, cancel workers/processes, preserve last committed result and remove only owned incomplete staging files.",
+      "depends_on": [
+        "G07"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-08.02.4",
+      "title": "Test command runs with network disabled after model provisioning; reject missing/unverified models with explicit install instructions.",
+      "depends_on": [
+        "G07"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-08.03.1",
+      "title": "Implement deterministic linear-gain mix of validated stems with clipping policy and streaming output; share mixer math with future playback engine.",
+      "depends_on": [
+        "G07"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-08.03.2",
+      "title": "Implement basic sequential CLI batch runner, per-item result codes and summary; continue/stop-on-error option, safe names and no duplicate overwrites.",
+      "depends_on": [
+        "G07"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-08.03.3",
+      "title": "Reuse evaluation harness for `benchmark`, enforce frozen evaluation manifest and output machine-readable quality/performance data.",
+      "depends_on": [
+        "G07"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-08.03.4",
+      "title": "Verify command output can be opened by independent audio tools, filenames are predictable and error status is nonzero on failure.",
+      "depends_on": [
+        "G07"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-08.04.1",
+      "title": "Write installation, model provisioning, format limitations, stream selection, separation, mix and troubleshooting instructions.",
+      "depends_on": [
+        "G07"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-08.04.2",
+      "title": "Package development CLI wheel/entry point and test in a clean environment with runtime dependencies only.",
+      "depends_on": [
+        "G07"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-08.04.3",
+      "title": "Run representative real inference on at least one supported CPU per release development OS; record model hash, commands and output evidence.",
+      "depends_on": [
+        "G07"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-09.01.1",
+      "title": "Enumerate actual output devices, supported channel layouts/rates and default device; handle unavailable or hot-unplugged device.",
+      "depends_on": [
+        "G08"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-09.01.2",
+      "title": "Open stereo output with validated configuration; resample preview data in a controlled worker when device rate differs.",
+      "depends_on": [
+        "G08"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-09.01.3",
+      "title": "Implement bounded ring buffer or prepared block queue; callback must not perform inference, blocking locks, filesystem reads or heavy allocations.",
+      "depends_on": [
+        "G08"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-09.01.4",
+      "title": "Track underruns, output errors, latency and stream shutdown; fail safely and keep UI operable.",
+      "depends_on": [
+        "G08"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-09.02.1",
+      "title": "Use one master sample cursor for all source/stem streams, with play, pause, stop and seek; no independently started per-stem players.",
+      "depends_on": [
+        "G08"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-09.02.2",
+      "title": "Flush/reprime buffers on seek, use generation tokens to discard stale queued blocks, and maintain deterministic resume position.",
+      "depends_on": [
+        "G08"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-09.02.3",
+      "title": "Implement loop start/end, region validation, end-of-stream behavior and transport events coalesced for UI updates.",
+      "depends_on": [
+        "G08"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-09.02.4",
+      "title": "Test equal alignment across tracks, rapid seek/pause and loop boundaries; measure drift over long playback.",
+      "depends_on": [
+        "G08"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-09.03.1",
+      "title": "Define immutable per-track gain, mute, solo and master gain state; specify whether multiple solos are allowed and preserve gains when muted.",
+      "depends_on": [
+        "G08"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-09.03.2",
+      "title": "Implement linear gain/dB mapping and small gain ramps to avoid clicks; combine stems using finite float32 or appropriate accumulator precision.",
+      "depends_on": [
+        "G08"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-09.03.3",
+      "title": "Implement deterministic original-versus-reconstruction switch and presets: dialogue only, music only, effects only, remove music, M&E and custom mix.",
+      "depends_on": [
+        "G08"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-09.03.4",
+      "title": "Apply preview-only limiter or warning if enabled; ensure export follows explicit user settings and uses the same mix math. Never silently alter individual stem files.",
+      "depends_on": [
+        "G08"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-09.04.1",
+      "title": "Compute peak/RMS summaries outside realtime critical path; throttle meter refresh and use nonblocking state transfer.",
+      "depends_on": [
+        "G08"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-09.04.2",
+      "title": "Provide clipping indicator, missing-stem warning and playback buffer status.",
+      "depends_on": [
+        "G08"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-09.04.3",
+      "title": "Test all mute/solo combinations, gain changes, clipping policy and sample-exact expected synthetic mixtures.",
+      "depends_on": [
+        "G08"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-09.05.1",
+      "title": "Stream per-channel min/max summaries into pyramidal waveform levels keyed by asset checksum and visualization settings.",
+      "depends_on": [
+        "G08"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-09.05.2",
+      "title": "Select display level based on viewport, zoom and timeline scale; avoid loading millions of samples for every redraw.",
+      "depends_on": [
+        "G08"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-09.05.3",
+      "title": "Implement region selection, zoom-to-fit, scroll, playhead and visible waveform cache invalidation on model reprocess.",
+      "depends_on": [
+        "G08"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-09.05.4",
+      "title": "Test arbitrary lengths, empty files, high-DPI resizing and responsive draw performance on long audio.",
+      "depends_on": [
+        "G08"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-09.06.1",
+      "title": "Select validated Qt multimedia or alternate local video decode path; disable native video audio when shared mixer supplies playback.",
+      "depends_on": [
+        "G08"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-09.06.2",
+      "title": "Map sample clock to source video timestamps, account for stream start offsets and variable frame rate; choose drift correction policy.",
+      "depends_on": [
+        "G08"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-09.06.3",
+      "title": "Support seeking, play/pause, loop and fallback when preview codec unsupported; show clear preview capability error while allowing valid audio export.",
+      "depends_on": [
+        "G08"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-09.06.4",
+      "title": "Measure A/V drift and responsiveness on multiple source containers and long playback; set acceptance tolerance in section E.",
+      "depends_on": [
+        "G08"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-10.01.1",
+      "title": "Create light/dark tokens for backgrounds, surfaces, borders, text, focus and semantic status; dialogue/music/effects use colors plus explicit labels/icons.",
+      "depends_on": [
+        "G09"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-10.01.2",
+      "title": "Establish typography, spacing, icon size, button/input states, keyboard focus, error and loading patterns; preserve consistent readable contrast.",
+      "depends_on": [
+        "G09"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-10.01.3",
+      "title": "Define layout for 1280\u00d7720 minimum target and 1080p/1440p/HiDPI: responsive splitters, collapsible mixer/sidebar, horizontal timeline scrolling and no fixed desktop-size canvas.",
+      "depends_on": [
+        "G09"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-10.01.4",
+      "title": "Define shortcut map (space play/pause, Ctrl/Cmd+O import/open, Ctrl/Cmd+S save, Ctrl/Cmd+E export) with focus-aware behavior and platform differences.",
+      "depends_on": [
+        "G09"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-10.02.1",
+      "title": "Implement Qt main window with menu bar, navigation/project area, central workspace, contextual panels and status bar.",
+      "depends_on": [
+        "G09"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-10.02.2",
+      "title": "Implement service injection, view-model state/event subscription, queued signals and main-thread-safe UI updates; no direct blocking model calls in widgets.",
+      "depends_on": [
+        "G09"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-10.02.3",
+      "title": "Persist window geometry, panel sizes and theme; recover gracefully when monitors/resolution change.",
+      "depends_on": [
+        "G09"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-10.02.4",
+      "title": "Implement accessibility names, tab order, keyboard navigation, readable status announcements and clear disabled control reasons.",
+      "depends_on": [
+        "G09"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-10.03.1",
+      "title": "Show create/open project, recent projects, drag-drop area and model availability status.",
+      "depends_on": [
+        "G09"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-10.03.2",
+      "title": "Connect file chooser/drop event to media inspection; validate paths and gracefully handle empty/multiple file selection.",
+      "depends_on": [
+        "G09"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-10.03.3",
+      "title": "Provide first-run model import/provisioning wizard with exact model size, license, verification and offline instructions.",
+      "depends_on": [
+        "G09"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-10.03.4",
+      "title": "Handle unavailable model, missing FFmpeg, unsupported device, permission errors and empty recent project list with actionable next steps.",
+      "depends_on": [
+        "G09"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-10.04.1",
+      "title": "Display filename, duration, format, audio streams, rate, channels, source offset and estimated disk use.",
+      "depends_on": [
+        "G09"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-10.04.2",
+      "title": "Let user choose stream, approved model, CPU/GPU mode, optional validated quality preset, output project folder and explicit downmix behavior.",
+      "depends_on": [
+        "G09"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-10.04.3",
+      "title": "Disable processing on invalid configuration; explain why and preserve user choices when correcting inputs.",
+      "depends_on": [
+        "G09"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-10.04.4",
+      "title": "Start job through shared service; never duplicate decode/model code in the UI.",
+      "depends_on": [
+        "G09"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-10.05.1",
+      "title": "Display distinct stages: validation, decoding, separation, reconstruction, finalization, completed.",
+      "depends_on": [
+        "G09"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-10.05.2",
+      "title": "Show actual processed duration/chunks, elapsed time and calibrated ETA or indeterminate state where unknown; do not invent smooth percent progress.",
+      "depends_on": [
+        "G09"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-10.05.3",
+      "title": "Provide cancel and retry, clear confirmation during final commit, concise error summary with optional diagnostic details.",
+      "depends_on": [
+        "G09"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-10.05.4",
+      "title": "Keep processing in controlled worker processes/threads; throttle progress events, disable conflicting actions and ensure GUI remains responsive.",
+      "depends_on": [
+        "G09"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-10.06.1",
+      "title": "Show original stereo mix and three aligned labeled stem tracks with common time ruler and sample-clock playhead.",
+      "depends_on": [
+        "G09"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-10.06.2",
+      "title": "Implement zoom, scroll, fit, seek, selection and loop region via shared transport; show loading placeholder only while actual waveform cache builds.",
+      "depends_on": [
+        "G09"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-10.06.3",
+      "title": "Bind waveform views to verified project output files; never show simulated waveforms as processed audio.",
+      "depends_on": [
+        "G09"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-10.06.4",
+      "title": "Ensure track labels, axes and control hit targets remain usable when panel width is reduced or high-DPI scaling enabled.",
+      "depends_on": [
+        "G09"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-10.07.1",
+      "title": "Connect play/pause/stop, seek, loop, original/reconstruction, gain, mute, solo and reset controls to playback engine.",
+      "depends_on": [
+        "G09"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-10.07.2",
+      "title": "Provide presets dialogue-only, no music, music-and-effects and custom; preserve/restore mixer settings and clearly mark active preset.",
+      "depends_on": [
+        "G09"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-10.07.3",
+      "title": "Render real peak meters, current time/total duration, selected playback device and clipping/underrun indicators.",
+      "depends_on": [
+        "G09"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-10.07.4",
+      "title": "Integrate synchronized video preview with resize/fullscreen capability where supported and clear fallback for unsupported codecs.",
+      "depends_on": [
+        "G09"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-10.08.1",
+      "title": "Build export options for all stems/individual/custom mix/M&E/video, codec, rate/bit depth, output names/folder and conflict confirmation; connect Phase 12 adapters when available.",
+      "depends_on": [
+        "G09"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-10.08.2",
+      "title": "Show estimated output sizes, sample alignment and any lossy/normalization choices. Warn when export mode unsupported instead of silently substituting.",
+      "depends_on": [
+        "G09"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-10.08.3",
+      "title": "Build settings for model registry, audio device, CPU threads, concurrency, cache location/size, theme and local diagnostic controls.",
+      "depends_on": [
+        "G09"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-10.08.4",
+      "title": "Add About, installed versions, license notices, model provenance, help and local diagnostics export; no required account or analytics.",
+      "depends_on": [
+        "G09"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-10.09.1",
+      "title": "Automate welcome/import/progress/cancel/preview/export screen behavior using pytest-qt and deterministic service fixtures.",
+      "depends_on": [
+        "G09"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-10.09.2",
+      "title": "Run real-model GUI smoke with actual media; confirm displayed waveforms derive from output and transport works.",
+      "depends_on": [
+        "G09"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-10.09.3",
+      "title": "Test 1280\u00d7720, 1920\u00d71080, 2560\u00d71440, 150%/200% DPI, maximized/resized windows and both themes; check clipping, scrolling and focus.",
+      "depends_on": [
+        "G09"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-10.09.4",
+      "title": "Validate keyboard-only operation, contrast, accessible labels and platform-native dialogs; conduct real-device visual review before approval.",
+      "depends_on": [
+        "G09"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-11.01.1",
+      "title": "Define `.stemcut` JSON with schema version, project UUID/name, source identity/relative path or external reference, audio stream mapping, source fingerprint, sample counts/timebase, stem assets and checksums.",
+      "depends_on": [
+        "G10"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-11.01.2",
+      "title": "Store model ID/version/hash and inference config, mixer settings, waveform-cache references, created/modified dates and exports; do not store user secrets.",
+      "depends_on": [
+        "G10"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-11.01.3",
+      "title": "Implement atomic manifest writes, validation, backward migration and explicit rejection of unsupported future schema; preserve backup before migration.",
+      "depends_on": [
+        "G10"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-11.01.4",
+      "title": "Reopen projects with moved/missing source, verify linked files by identity/hash as appropriate, allow explicit relink and never delete external source files.",
+      "depends_on": [
+        "G10"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-11.02.1",
+      "title": "Implement schema and migrations with foreign keys and indexes; enable suitable journal mode and connection/thread policy.",
+      "depends_on": [
+        "G10"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-11.02.2",
+      "title": "Store metadata only, not media BLOBs; use parameterized queries, transactions and durable job attempts.",
+      "depends_on": [
+        "G10"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-11.02.3",
+      "title": "Designate project manifest/files as portable project truth and SQLite as app index/job ledger; define crash reconciliation when they diverge.",
+      "depends_on": [
+        "G10"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-11.02.4",
+      "title": "Test migrations, restart, duplicate IDs, transaction rollback, corrupted DB recovery and manifest reindexing; document backup strategy.",
+      "depends_on": [
+        "G10"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-11.03.1",
+      "title": "Implement explicit state machine with guarded transitions, per-attempt ID, monotonically increasing progress sequence and terminal result record.",
+      "depends_on": [
+        "G10"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-11.03.2",
+      "title": "Implement queue ordering, pause/start-new-job control, configurable bounded concurrency, memory/CPU budget and disk preflight before each job.",
+      "depends_on": [
+        "G10"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-11.03.3",
+      "title": "Isolate workers, propagate cancellation token, handle timeouts and terminate FFmpeg/worker subprocess trees safely.",
+      "depends_on": [
+        "G10"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-11.03.4",
+      "title": "Classify retryable transient I/O/device errors versus permanent unsupported media/model issues; no uncontrolled automatic retries.",
+      "depends_on": [
+        "G10"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-11.04.1",
+      "title": "On startup inspect active jobs and staging markers, verify process identity if relevant, mark interrupted jobs without pretending they completed.",
+      "depends_on": [
+        "G10"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-11.04.2",
+      "title": "Resume from verified durable checkpoints only when model, input fingerprint and config match; otherwise restart in a new attempt.",
+      "depends_on": [
+        "G10"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-11.04.3",
+      "title": "Reconcile file commits and DB state after interrupted atomic publication; use manifest/hash evidence before marking completed.",
+      "depends_on": [
+        "G10"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-11.04.4",
+      "title": "Simulate crashes during decode, inference, reconstruct and commit; ensure old complete results preserved and no orphaned active job blocks queue.",
+      "depends_on": [
+        "G10"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-11.05.1",
+      "title": "Support multi-file/folder import with explicit traversal rules, filtering, symlink avoidance, duplicate detection and per-item stream configuration.",
+      "depends_on": [
+        "G10"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-11.05.2",
+      "title": "Show queue order, per-file duration, state, progress, cancel/retry, errors and aggregate counts; allow stop-on-error or continue behavior.",
+      "depends_on": [
+        "G10"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-11.05.3",
+      "title": "Apply export/output naming policy to avoid collisions; never automatically overwrite different source projects with same basename.",
+      "depends_on": [
+        "G10"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-11.05.4",
+      "title": "Test mixed valid/invalid batch, cancellation of one/all jobs, restart and constrained resources with real inference smoke.",
+      "depends_on": [
+        "G10"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-11.06.1",
+      "title": "Track managed cache/staging assets separately from user-owned source/export paths; use ownership marker and canonical path containment.",
+      "depends_on": [
+        "G10"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-11.06.2",
+      "title": "Implement size accounting, LRU/retention policy for regenerable artifacts, skip active/pinned assets and require confirmation for destructive project removal.",
+      "depends_on": [
+        "G10"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-11.06.3",
+      "title": "Provide open/save/save-as/recent projects, project migration, source relink, optional portable project copy and explicit export retention.",
+      "depends_on": [
+        "G10"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-11.06.4",
+      "title": "Test read-only projects, lost disk, symlink escape, low storage, deletion and recovery; ensure original user media never removed by cleanup.",
+      "depends_on": [
+        "G10"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-12.01.1",
+      "title": "Define export mode: all stems, individual stem, remove music, remove dialogue/M&E, custom mixer snapshot, or video replacement/additional track.",
+      "depends_on": [
+        "G11"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-12.01.2",
+      "title": "Validate all selected stem assets match expected rate, channels and length; validate codec/bit depth/rate and output folder policy.",
+      "depends_on": [
+        "G11"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-12.01.3",
+      "title": "Compute output names using sanitized project/stem variables; handle duplicates and conflict decisions explicitly; keep source untouched.",
+      "depends_on": [
+        "G11"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-12.01.4",
+      "title": "Estimate disk usage including temp outputs and codec overhead; require explicit overwrite where destination exists.",
+      "depends_on": [
+        "G11"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-12.02.1",
+      "title": "Implement streaming WAV PCM16/24/float32 and FLAC via suitable approved library/FFmpeg; validate codec-specific limitations and maximum file sizes.",
+      "depends_on": [
+        "G11"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-12.02.2",
+      "title": "Implement common sample-rate conversion and deterministic sample counts; use suitable dither when reducing bit depth if enabled/documented.",
+      "depends_on": [
+        "G11"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-12.02.3",
+      "title": "Implement explicit peak normalization/loudness normalization for exported mix only as selected; detect clipping/overrange and warn or apply chosen prevention policy. Do not silently alter separate stems.",
+      "depends_on": [
+        "G11"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-12.02.4",
+      "title": "Support MP3 only when build and rights permit; document encoder priming/delay and recommend WAV/FLAC for sample-aligned editing.",
+      "depends_on": [
+        "G11"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-12.03.1",
+      "title": "Use mixer state snapshot to compute streamed custom mix and presets with same gain semantics as preview.",
+      "depends_on": [
+        "G11"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-12.03.2",
+      "title": "Write to owned temporary path, independently probe/decode finished audio, verify sample rate/channels/duration and no unexpected clipping.",
+      "depends_on": [
+        "G11"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-12.03.3",
+      "title": "Atomically publish with conflict policy, record export manifest, checksums, codec parameters, input model and timing; cancellation leaves previous export intact.",
+      "depends_on": [
+        "G11"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-12.03.4",
+      "title": "Test mixed gain, absent stems, low disk, huge output, filename collisions, interruption and source hash preservation.",
+      "depends_on": [
+        "G11"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-12.04.1",
+      "title": "Preserve selected video stream, original stream ordering/disposition as relevant and requested audio replacement/additional track; do not inadvertently replace every language track.",
+      "depends_on": [
+        "G11"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-12.04.2",
+      "title": "Map separated audio start and length to source timeline; handle negative/nonzero PTS, stream offsets, VFR and encoder delay according to explicit policy.",
+      "depends_on": [
+        "G11"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-12.04.3",
+      "title": "Define output handling for audio shorter/longer than video: preserve picture duration and align/pad/truncate audio only with documented user-visible policy.",
+      "depends_on": [
+        "G11"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-12.04.4",
+      "title": "Preserve compatible requested metadata, subtitles/chapters/other audio tracks where supported; warn about omitted tracks/container limitations before export.",
+      "depends_on": [
+        "G11"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-12.05.1",
+      "title": "Select compatible container/video codec; prefer stream-copy video and encode only chosen audio when supported.",
+      "depends_on": [
+        "G11"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-12.05.2",
+      "title": "If incompatible, explain container alternative or ask user to authorize explicit video transcode; expose quality preset and actual cost/expected change.",
+      "depends_on": [
+        "G11"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-12.05.3",
+      "title": "Track FFmpeg progress, cancellation, bounded stderr and resource limits; never execute arbitrary shell commands.",
+      "depends_on": [
+        "G11"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-12.05.4",
+      "title": "Independently probe output for intended streams, offsets/duration and decode validity; compare video stream payload/checksum when claiming unchanged stream copy, and validate A/V sync using fixtures.",
+      "depends_on": [
+        "G11"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-12.06.1",
+      "title": "Export all three synchronized WAVs plus manifest/README containing rate, start offset, sample length and source timecode where available.",
+      "depends_on": [
+        "G11"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-12.06.2",
+      "title": "Verify import/reconstruction in at least one actual editor on representative media; preserve stereo channel layout and avoid accidental timeline shifts.",
+      "depends_on": [
+        "G11"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-12.06.3",
+      "title": "Document editor-specific manual import steps as reliable fallback for unsupported XML integration.",
+      "depends_on": [
+        "G11"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-12.07.1",
+      "title": "Determine actual supported interchange format/version for each intended editor (Resolve, Premiere, Final Cut); do not assume XML interchange compatibility.",
+      "depends_on": [
+        "G11"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-12.07.2",
+      "title": "Implement adapter with frame-rate rational/timebase mapping, media links, aligned clip starts/durations and separate labeled stereo tracks.",
+      "depends_on": [
+        "G11"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-12.07.3",
+      "title": "Validate generated files against format rules and actual importer versions; test NTSC fractional rates, nonzero audio offsets and moved media.",
+      "depends_on": [
+        "G11"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-12.07.4",
+      "title": "If an importer is unavailable or fails, keep integration marked experimental/deferred and retain universal WAV workflow. Do not claim untested application support.",
+      "depends_on": [
+        "G11"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-13.01.1",
+      "title": "Identify user source media, private projects, cache, checkpoints, app binaries, manifests, logs and release credentials; classify trust boundaries.",
+      "depends_on": [
+        "G12"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-13.01.2",
+      "title": "Model malicious media headers/codecs, path injection, unsafe archive extraction, hostile model graphs, untrusted project files, dependency compromise and disk/RAM exhaustion.",
+      "depends_on": [
+        "G12"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-13.01.3",
+      "title": "Define adversary assumptions, OS permissions, mitigations, residual risks and tests mapped to threats; do not claim complete sandboxing where unavailable.",
+      "depends_on": [
+        "G12"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-13.01.4",
+      "title": "Review design and implementation against threat inventory; prioritize exploitable paths and release blockers.",
+      "depends_on": [
+        "G12"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-13.02.1",
+      "title": "Verify patched FFmpeg/FFprobe binaries and selected codecs; resolve trusted executable paths rather than arbitrary current-directory binaries.",
+      "depends_on": [
+        "G12"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-13.02.2",
+      "title": "Enforce shell-free argument arrays, explicit local protocol whitelist, no remote playlists/URLs, and no unrestricted user-supplied flags.",
+      "depends_on": [
+        "G12"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-13.02.3",
+      "title": "Apply practical process-tree timeouts, file/byte/duration limits, constrained worker privileges and platform-supported resource restrictions.",
+      "depends_on": [
+        "G12"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-13.02.4",
+      "title": "Test malicious filenames, malformed/truncated media, oversized metadata, recursive inputs and cancellation while stderr is busy; verify no external network access.",
+      "depends_on": [
+        "G12"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-13.03.1",
+      "title": "Use trusted signed release manifest and hashes, validated model ID/version and size bounds; do not treat hash alone as proof of origin.",
+      "depends_on": [
+        "G12"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-13.03.2",
+      "title": "Reject arbitrary Python model code, untrusted pickle checkpoints, unexpected custom ops and external tensor references escaping the model directory.",
+      "depends_on": [
+        "G12"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-13.03.3",
+      "title": "Run controlled model validation before activation; handle malformed ONNX, unsupported shape and resource abuse without replacing approved model.",
+      "depends_on": [
+        "G12"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-13.03.4",
+      "title": "Support safe rollback, explicit revocation notices and locally imported trusted bundles; no silent network calls to activate offline inference.",
+      "depends_on": [
+        "G12"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-13.04.1",
+      "title": "Validate canonical paths, symlink boundaries, reserved names, archive member paths and output collision rules across operating systems.",
+      "depends_on": [
+        "G12"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-13.04.2",
+      "title": "Use private app-owned staging directories, atomic writes, safe file permissions and ownership markers for cleanup.",
+      "depends_on": [
+        "G12"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-13.04.3",
+      "title": "Verify source media hashes before/after destructive operations and never delete source during project/cache cleanup.",
+      "depends_on": [
+        "G12"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-13.04.4",
+      "title": "Parameterize SQL, validate manifest schema and test corrupt DB, path traversal, symlink escape, unsafe extraction and concurrent writes.",
+      "depends_on": [
+        "G12"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-13.05.1",
+      "title": "Disable telemetry and remote media/model requests by default; make optional model/update requests separate, explicit and transparent.",
+      "depends_on": [
+        "G12"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-13.05.2",
+      "title": "Audit network behavior with monitoring/firewall during offline install/provisioned processing, preview and export.",
+      "depends_on": [
+        "G12"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-13.05.3",
+      "title": "Redact logs, avoid source audio samples in diagnostics, make sharing user-initiated and show contents before exporting reports.",
+      "depends_on": [
+        "G12"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-13.05.4",
+      "title": "Document local storage paths, cache retention, deletion controls, no-account operation and limits of OS-level privacy.",
+      "depends_on": [
+        "G12"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-13.06.1",
+      "title": "Enforce worker, RAM, disk, decoded sample and archive size bounds; handle user-configurable caps without unbounded overrides.",
+      "depends_on": [
+        "G12"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-13.06.2",
+      "title": "Test out-of-disk, process kill, worker crash, unplugged audio device, missing media, invalid model, power-loss-style interruption and restart.",
+      "depends_on": [
+        "G12"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-13.06.3",
+      "title": "Ensure meaningful error codes, safe retry, cleanup and retained completed assets; no stuck jobs, orphan processes or false completion.",
+      "depends_on": [
+        "G12"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-13.07.1",
+      "title": "Generate SBOM for source, packaged runtime, native binaries and model artifacts; record exact versions, hashes and licenses.",
+      "depends_on": [
+        "G12"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-13.07.2",
+      "title": "Run dependency/advisory scans (including native media tools), secret scans and relevant static security checks; triage actual exposure and severity.",
+      "depends_on": [
+        "G12"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-13.07.3",
+      "title": "Restrict CI permissions, isolate signing credentials and protect release jobs; pin trusted actions and review changes to dependencies.",
+      "depends_on": [
+        "G12"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-13.07.4",
+      "title": "Create `SECURITY.md`, reporting channel, supported-version and patch policy; define security release workflow and rollback procedures.",
+      "depends_on": [
+        "G12"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-14.01.1",
+      "title": "Cover transforms, chunk math, resampling, mixer gains, output naming, manifests, validation and state transitions.",
+      "depends_on": [
+        "G13"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-14.01.2",
+      "title": "Use Hypothesis/randomized tests for lengths, rates, amplitudes, overlap settings, path names and valid/invalid job sequences; store seed on failure.",
+      "depends_on": [
+        "G13"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-14.01.3",
+      "title": "Test all boundary cases: one sample, shorter than FFT/chunk, exact chunk multiples, silence, NaN/Inf, absent source, long length.",
+      "depends_on": [
+        "G13"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-14.01.4",
+      "title": "Target \u226585% deterministic core coverage as proposed; inspect uncovered critical branches instead of relying on coverage percentage alone.",
+      "depends_on": [
+        "G13"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-14.02.1",
+      "title": "Decode genuine generated/rights-cleared WAV/video fixtures using distributed FFmpeg; use actual approved ONNX model for integration subset.",
+      "depends_on": [
+        "G13"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-14.02.2",
+      "title": "Run import \u2192 separate \u2192 validate \u2192 mix \u2192 audio export \u2192 video export; independently decode output and compare timing and numerical contracts.",
+      "depends_on": [
+        "G13"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-14.02.3",
+      "title": "Test model load/parity, invalid artifact, missing providers, resource limits and interruption with real workers.",
+      "depends_on": [
+        "G13"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-14.02.4",
+      "title": "Run offline tests with network blocked and model provisioned; ensure no external services required.",
+      "depends_on": [
+        "G13"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-14.03.1",
+      "title": "Generate synthetic fixtures with known stereo time offsets and known exact lengths; include rights-cleared real audio for listening and quality metrics.",
+      "depends_on": [
+        "G13"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-14.03.2",
+      "title": "Run deterministic fast matrix in CI; schedule long-file/quality/platform jobs separately so resource-heavy tests are never silently skipped.",
+      "depends_on": [
+        "G13"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-14.03.3",
+      "title": "Maintain per-format/platform support table with tested versions and known limitations; remove untested claims from release docs.",
+      "depends_on": [
+        "G13"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-14.03.4",
+      "title": "Test actual installation package on clean target machines, not just development environment; Phase 15 repeats clean-install validation.",
+      "depends_on": [
+        "G13"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-14.04.1",
+      "title": "Automate primary GUI paths, error and empty states, keyboard shortcuts, gain/mute/solo, seek, export and project reopening.",
+      "depends_on": [
+        "G13"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-14.04.2",
+      "title": "Verify screen resize/maximize, high DPI, text truncation, splitters, dark/light themes and focus behavior on real platforms.",
+      "depends_on": [
+        "G13"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-14.04.3",
+      "title": "Measure responsiveness during separation/batch, playback underruns and A/V drift; investigate actual bottlenecks.",
+      "depends_on": [
+        "G13"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-14.04.4",
+      "title": "Have an editor perform import \u2192 no music \u2192 M&E \u2192 video export without developer guidance; record friction and corrective tasks.",
+      "depends_on": [
+        "G13"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-14.05.1",
+      "title": "Re-run fixed held-out quality benchmark on exact shipped model/backend and hardware; publish per-stem metrics and actual listening results.",
+      "depends_on": [
+        "G13"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-14.05.2",
+      "title": "Measure end-to-end throughput, inference RTF, peak process-tree RAM, disk growth, startup and cancellation on declared reference systems.",
+      "depends_on": [
+        "G13"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-14.05.3",
+      "title": "Compare with previous accepted artifact and target thresholds; detect performance/stereo regression and evaluate quantization separately.",
+      "depends_on": [
+        "G13"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-14.05.4",
+      "title": "Save raw measurement reports, model/data/commit hashes and environment; no fabricated benchmark values or hand-edited pass statuses.",
+      "depends_on": [
+        "G13"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-14.06.1",
+      "title": "Map US-01\u201315 to phase task IDs, automated tests, manual test evidence and release status.",
+      "depends_on": [
+        "G13"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-14.06.2",
+      "title": "Classify defects as release-blocking, high, medium or minor with impact and reproduction; fix underlying generalized failure, not just fixture behavior.",
+      "depends_on": [
+        "G13"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-14.06.3",
+      "title": "Re-run affected test groups and full relevant regression suite after fixes; do not remove or loosen tests to get green CI.",
+      "depends_on": [
+        "G13"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-14.06.4",
+      "title": "Record approved conditional deferrals (e.g. specific NLE adapter), known limitations and release candidate review; fail on missing mandatory evidence.",
+      "depends_on": [
+        "G13"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-15.01.1",
+      "title": "Freeze runtime-only dependency graph (no training PyTorch/CUDA unless explicitly required for separate optional package); select tested Python interpreter and native wheels.",
+      "depends_on": [
+        "G14"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-15.01.2",
+      "title": "Build PyInstaller one-folder package with Qt plugins, ONNX Runtime, sound libraries and verified FFmpeg/FFprobe binaries; resolve native library discovery per OS.",
+      "depends_on": [
+        "G14"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-15.01.3",
+      "title": "Include approved model artifact or explicit offline-capable trusted import flow; validate manifest and model compatibility at first run.",
+      "depends_on": [
+        "G14"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-15.01.4",
+      "title": "Include icons, application metadata, license texts, third-party notices, SBOM, help and support paths; verify package content matches declared build.",
+      "depends_on": [
+        "G14"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-15.02.1",
+      "title": "Remove unused Qt plugins, unnecessary training dependencies, caches, private paths and test assets; preserve all required codec/audio functionality.",
+      "depends_on": [
+        "G14"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-15.02.2",
+      "title": "Measure package size, install size, cold/warm startup and dependency loading on clean OS; record actual numbers rather than promised package size.",
+      "depends_on": [
+        "G14"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-15.02.3",
+      "title": "Confirm local working directories, readonly application bundle, portable project paths and non-admin default install where possible.",
+      "depends_on": [
+        "G14"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-15.03.1",
+      "title": "Build Windows x64 runtime on Windows runner; package signed installer or documented unsigned test package plus portable distribution if supported.",
+      "depends_on": [
+        "G14"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-15.03.2",
+      "title": "Register shortcuts/file associations only with appropriate installer behavior; preserve user projects and settings during upgrade/uninstall.",
+      "depends_on": [
+        "G14"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-15.03.3",
+      "title": "Test clean Windows machine without developer tools, audio devices, Unicode/long paths and real model inference; document signing/SmartScreen status.",
+      "depends_on": [
+        "G14"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-15.04.1",
+      "title": "Build against declared compatible distro/glibc baseline; package AppImage or validated equivalent portable bundle.",
+      "depends_on": [
+        "G14"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-15.04.2",
+      "title": "Test distribution dependencies, Wayland/X11 where supported, PulseAudio/PipeWire/ALSA through actual device layer and FFmpeg binary compatibility.",
+      "depends_on": [
+        "G14"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-15.04.3",
+      "title": "Test clean supported distro, no system Python dependency, offline workflow and upgrade/uninstall instructions; document exact tested distros.",
+      "depends_on": [
+        "G14"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-15.05.1",
+      "title": "Build arm64 `.app` and `.dmg` on appropriate runner; verify native architecture for Python, Qt, ONNX and media tools.",
+      "depends_on": [
+        "G14"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-15.05.2",
+      "title": "Handle application permissions, bundle paths, model cache and audio output; evaluate signing/notarization requirements and costs before public distribution.",
+      "depends_on": [
+        "G14"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-15.05.3",
+      "title": "Test clean supported macOS on actual Apple Silicon; document Gatekeeper status; do not claim Intel Mac compatibility without separate build and test.",
+      "depends_on": [
+        "G14"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-15.06.1",
+      "title": "Define `ci.yml`, `integration.yml`, `model-validation.yml`, `benchmark.yml`, `security.yml`, `desktop-build.yml`, `release.yml` with least-privilege permissions.",
+      "depends_on": [
+        "G14"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-15.06.2",
+      "title": "Build per-OS packages from exact tag/commit and approved model hash; sign artifacts where available, generate checksum manifest and SBOM.",
+      "depends_on": [
+        "G14"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-15.06.3",
+      "title": "Require successful tests and human release approval before publishing; prevent untrusted PR code from reaching release credentials.",
+      "depends_on": [
+        "G14"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-15.06.4",
+      "title": "Publish versioned artifacts to approved GitHub Releases or distribution channel, with provenance, install instructions, known issues and rollback path.",
+      "depends_on": [
+        "G14"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-15.07.1",
+      "title": "Verify installer checksum/signature, install on clean VM/hardware and launch without developer dependencies.",
+      "depends_on": [
+        "G14"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-15.07.2",
+      "title": "Install/import approved model, disable network and run actual audio/video separation, playback, export, reopen and batch smoke.",
+      "depends_on": [
+        "G14"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-15.07.3",
+      "title": "Test update from prior version, project migration and uninstall; ensure user source media and exports survive.",
+      "depends_on": [
+        "G14"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-15.07.4",
+      "title": "Record package hashes, OS, installer/runtime/model versions, logs and evidence; block publication for platform-specific failures.",
+      "depends_on": [
+        "G14"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-16.01.1",
+      "title": "Select a small group of authorized technical testers across supported OS/CPU classes; explain concept-to-alpha limitations and privacy behavior.",
+      "depends_on": [
+        "G15"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-16.01.2",
+      "title": "Provide rights-cleared sample projects and instructions: import, split, no music, dialogue only, M&E, save/reopen, export.",
+      "depends_on": [
+        "G15"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-16.01.3",
+      "title": "Collect voluntary issue reports and sanitized diagnostics only with consent; do not request private media by default.",
+      "depends_on": [
+        "G15"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-16.01.4",
+      "title": "Triage crashes, separation errors, performance, synchronization, UI and installation issues; fix and rerun relevant gates.",
+      "depends_on": [
+        "G15"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-16.02.1",
+      "title": "Invite video editors/localization professionals to evaluate dialogue clarity, bleed, preservation of effects, M&E quality and export usefulness.",
+      "depends_on": [
+        "G15"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-16.02.2",
+      "title": "Measure task completion, actual processing time, failures, quality scores and friction using explicit test protocol; do not convert anecdotal feedback into invented statistics.",
+      "depends_on": [
+        "G15"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-16.02.3",
+      "title": "Capture difficult scenes only with explicit rights/permission; add generalizable anonymized regression fixtures when lawful.",
+      "depends_on": [
+        "G15"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-16.02.4",
+      "title": "Prioritize release-blocking findings and retest; if quality target fails, return to Phases 02\u201306 rather than adding UI features to conceal it.",
+      "depends_on": [
+        "G15"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-16.03.1",
+      "title": "Confirm all mandatory gates G00\u2013G15, model rights, supported platforms, current vulnerability review and final release package hashes.",
+      "depends_on": [
+        "G15"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-16.03.2",
+      "title": "Verify quality/performance thresholds, per-stem reports, actual supported codecs, documented known limitations and beta findings resolved or approved.",
+      "depends_on": [
+        "G15"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-16.03.3",
+      "title": "Tag exact release commit and publish approved binaries, model assets/provisioning, checksums, release notes, license notices and user guide.",
+      "depends_on": [
+        "G15"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-16.03.4",
+      "title": "Provide rollback/download of supported previous release, issue reporting and troubleshooting; define patch cadence and model-update policy.",
+      "depends_on": [
+        "G15"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-16.04.1",
+      "title": "Update public case study status only after actual implementation; replace concept mockups with genuine screenshots while keeping illustrative diagrams labeled.",
+      "depends_on": [
+        "G15"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-16.04.2",
+      "title": "Publish actual before/after examples using redistributable media and measured model output; clearly separate source-paper numbers from StemCut results.",
+      "depends_on": [
+        "G15"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-16.04.3",
+      "title": "Add user guide, architecture, supported platforms, model provenance and benchmark methodology; avoid unsupported claims such as perfect separation, universal CPU speed or no maintenance.",
+      "depends_on": [
+        "G15"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-16.04.4",
+      "title": "Add project/release link only once verified and authorized; do not expose internal market/feasibility reports in public case study.",
+      "depends_on": [
+        "G15"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-16.05.1",
+      "title": "Monitor security advisories, OS/runtime compatibility and release feedback; review exact shipped dependency versions rather than relying on major version only.",
+      "depends_on": [
+        "G15"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-16.05.2",
+      "title": "Test and publish security/bugfix releases with reproducible changelog, artifact hashes and regression evidence.",
+      "depends_on": [
+        "G15"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-16.05.3",
+      "title": "Keep model improvements optional/versioned; preserve old projects' provenance and allow explicit reprocessing.",
+      "depends_on": [
+        "G15"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    },
+    {
+      "id": "SC-16.05.4",
+      "title": "Prioritize post-v1 features based on actual user needs: higher-quality model, dialogue enhancement, vocal music handling, acceleration, VST3/CLAP, NLE plugins, surround and browser runtime. Do not expand v1 before its mandatory gates pass.",
+      "depends_on": [
+        "G15"
+      ],
+      "status": "not_started",
+      "owner": "implementation-agent",
+      "commit": null,
+      "tests": [],
+      "evidence": [],
+      "blocker": null,
+      "next_action": "Follow approved plan dependency gates."
+    }
+  ]
+}
