@@ -1,0 +1,51 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "stemcut-stereo"
+version = "0.0.1"
+description = "Research-stage foundations for local three-stem stereo separation"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = "LicenseRef-PolyForm-Noncommercial-1.0.0"
+license-files = ["LICENSE", "NOTICE", "THIRD_PARTY_NOTICES.md"]
+dependencies = ["numpy>=2.2,<3", "pydantic>=2.11,<3", "platformdirs>=4.3,<5"]
+
+[project.scripts]
+stemcut = "stemcut.cli.main:main"
+
+[dependency-groups]
+dev = ["pytest>=8.3,<10", "hypothesis>=6.130,<7", "pytest-cov>=6,<8", "ruff>=0.11,<1", "mypy>=1.15,<2", "pip-audit>=2.9,<3", "pre-commit>=4,<5"]
+# Keep training and GUI imports out of the runtime. These groups deliberately
+# remain empty until model and GUI dependencies pass their respective gates.
+desktop = []
+train = []
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/stemcut"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+extend-exclude = ["STEMCUT_STEREO_DEVELOPMENT_PLAN.md"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+packages = ["stemcut"]
+mypy_path = "src"
+
+[tool.coverage.run]
+source = ["stemcut"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true

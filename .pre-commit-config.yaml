@@ -1,0 +1,13 @@
+repos:
+  - repo: local
+    hooks:
+      - id: repository-guard
+        name: Reject private files and large model artifacts
+        entry: .venv/bin/python scripts/check_repository.py
+        language: system
+        pass_filenames: false
+      - id: ruff
+        name: Ruff check
+        entry: .venv/bin/ruff check
+        language: system
+        types: [python]

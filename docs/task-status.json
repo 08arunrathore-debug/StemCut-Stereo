@@ -8,7 +8,7 @@
       "depends_on": [],
       "status": "in_progress",
       "owner": "implementation-agent",
-      "commit": null,
+      "commit": "389d530",
       "tests": [],
       "evidence": [
         "docs/research-foundation.md",
@@ -24,7 +24,7 @@
       "depends_on": [],
       "status": "in_progress",
       "owner": "implementation-agent",
-      "commit": null,
+      "commit": "389d530",
       "tests": [],
       "evidence": [
         "docs/research-foundation.md",
@@ -40,7 +40,7 @@
       "depends_on": [],
       "status": "in_progress",
       "owner": "implementation-agent",
-      "commit": null,
+      "commit": "389d530",
       "tests": [],
       "evidence": [
         "docs/research-foundation.md",
@@ -56,7 +56,7 @@
       "depends_on": [],
       "status": "in_progress",
       "owner": "implementation-agent",
-      "commit": null,
+      "commit": "389d530",
       "tests": [],
       "evidence": [
         "docs/research-foundation.md",
@@ -72,7 +72,7 @@
       "depends_on": [],
       "status": "in_progress",
       "owner": "implementation-agent",
-      "commit": null,
+      "commit": "389d530",
       "tests": [],
       "evidence": [
         "docs/research-foundation.md",
@@ -88,7 +88,7 @@
       "depends_on": [],
       "status": "in_progress",
       "owner": "implementation-agent",
-      "commit": null,
+      "commit": "389d530",
       "tests": [],
       "evidence": [
         "docs/research-foundation.md",
@@ -104,7 +104,7 @@
       "depends_on": [],
       "status": "in_progress",
       "owner": "implementation-agent",
-      "commit": null,
+      "commit": "389d530",
       "tests": [],
       "evidence": [
         "docs/research-foundation.md",
@@ -120,7 +120,7 @@
       "depends_on": [],
       "status": "in_progress",
       "owner": "implementation-agent",
-      "commit": null,
+      "commit": "389d530",
       "tests": [],
       "evidence": [
         "docs/research-foundation.md",
@@ -136,7 +136,7 @@
       "depends_on": [],
       "status": "in_progress",
       "owner": "implementation-agent",
-      "commit": null,
+      "commit": "389d530",
       "tests": [],
       "evidence": [
         "docs/research-foundation.md",
@@ -152,7 +152,7 @@
       "depends_on": [],
       "status": "in_progress",
       "owner": "implementation-agent",
-      "commit": null,
+      "commit": "389d530",
       "tests": [],
       "evidence": [
         "docs/research-foundation.md",
@@ -168,7 +168,7 @@
       "depends_on": [],
       "status": "in_progress",
       "owner": "implementation-agent",
-      "commit": null,
+      "commit": "389d530",
       "tests": [],
       "evidence": [
         "docs/research-foundation.md",
@@ -184,7 +184,7 @@
       "depends_on": [],
       "status": "in_progress",
       "owner": "implementation-agent",
-      "commit": null,
+      "commit": "389d530",
       "tests": [],
       "evidence": [
         "docs/research-foundation.md",
@@ -200,7 +200,7 @@
       "depends_on": [],
       "status": "in_progress",
       "owner": "implementation-agent",
-      "commit": null,
+      "commit": "389d530",
       "tests": [],
       "evidence": [
         "docs/research-foundation.md",
@@ -216,7 +216,7 @@
       "depends_on": [],
       "status": "in_progress",
       "owner": "implementation-agent",
-      "commit": null,
+      "commit": "389d530",
       "tests": [],
       "evidence": [
         "docs/research-foundation.md",
@@ -232,7 +232,7 @@
       "depends_on": [],
       "status": "in_progress",
       "owner": "implementation-agent",
-      "commit": null,
+      "commit": "389d530",
       "tests": [],
       "evidence": [
         "docs/research-foundation.md",
@@ -248,7 +248,7 @@
       "depends_on": [],
       "status": "in_progress",
       "owner": "implementation-agent",
-      "commit": null,
+      "commit": "389d530",
       "tests": [],
       "evidence": [
         "docs/research-foundation.md",
@@ -264,7 +264,7 @@
       "depends_on": [],
       "status": "in_progress",
       "owner": "implementation-agent",
-      "commit": null,
+      "commit": "389d530",
       "tests": [],
       "evidence": [
         "docs/research-foundation.md",
@@ -280,7 +280,7 @@
       "depends_on": [],
       "status": "in_progress",
       "owner": "implementation-agent",
-      "commit": null,
+      "commit": "389d530",
       "tests": [],
       "evidence": [
         "docs/research-foundation.md",
@@ -296,7 +296,7 @@
       "depends_on": [],
       "status": "in_progress",
       "owner": "implementation-agent",
-      "commit": null,
+      "commit": "389d530",
       "tests": [],
       "evidence": [
         "docs/research-foundation.md",
@@ -312,7 +312,7 @@
       "depends_on": [],
       "status": "in_progress",
       "owner": "implementation-agent",
-      "commit": null,
+      "commit": "389d530",
       "tests": [],
       "evidence": [
         "docs/research-foundation.md",
@@ -328,7 +328,7 @@
       "depends_on": [],
       "status": "in_progress",
       "owner": "implementation-agent",
-      "commit": null,
+      "commit": "389d530",
       "tests": [],
       "evidence": [
         "docs/research-foundation.md",
@@ -344,7 +344,7 @@
       "depends_on": [],
       "status": "in_progress",
       "owner": "implementation-agent",
-      "commit": null,
+      "commit": "389d530",
       "tests": [],
       "evidence": [
         "docs/research-foundation.md",
@@ -360,7 +360,7 @@
       "depends_on": [],
       "status": "in_progress",
       "owner": "implementation-agent",
-      "commit": null,
+      "commit": "389d530",
       "tests": [],
       "evidence": [
         "docs/research-foundation.md",
@@ -376,13 +376,19 @@
       "depends_on": [
         "G00"
       ],
-      "status": "not_started",
+      "status": "verified",
       "owner": "implementation-agent",
       "commit": null,
-      "tests": [],
-      "evidence": [],
+      "tests": [
+        "uv run --locked pytest --cov",
+        "uv run --locked ruff check .",
+        "uv run --locked mypy"
+      ],
+      "evidence": [
+        "docs/phase-01-report.md"
+      ],
       "blocker": null,
-      "next_action": "Follow approved plan dependency gates."
+      "next_action": "Preserve G00/G01 gating; complete remaining independent infrastructure."
     },
     {
       "id": "SC-01.01.2",
@@ -390,13 +396,19 @@
       "depends_on": [
         "G00"
       ],
-      "status": "not_started",
+      "status": "verified",
       "owner": "implementation-agent",
       "commit": null,
-      "tests": [],
-      "evidence": [],
+      "tests": [
+        "uv run --locked pytest --cov",
+        "uv run --locked ruff check .",
+        "uv run --locked mypy"
+      ],
+      "evidence": [
+        "docs/phase-01-report.md"
+      ],
       "blocker": null,
-      "next_action": "Follow approved plan dependency gates."
+      "next_action": "Preserve G00/G01 gating; complete remaining independent infrastructure."
     },
     {
       "id": "SC-01.01.3",
@@ -404,13 +416,19 @@
       "depends_on": [
         "G00"
       ],
-      "status": "not_started",
+      "status": "verified",
       "owner": "implementation-agent",
       "commit": null,
-      "tests": [],
-      "evidence": [],
+      "tests": [
+        "uv run --locked pytest --cov",
+        "uv run --locked ruff check .",
+        "uv run --locked mypy"
+      ],
+      "evidence": [
+        "docs/phase-01-report.md"
+      ],
       "blocker": null,
-      "next_action": "Follow approved plan dependency gates."
+      "next_action": "Preserve G00/G01 gating; complete remaining independent infrastructure."
     },
     {
       "id": "SC-01.01.4",
@@ -418,13 +436,19 @@
       "depends_on": [
         "G00"
       ],
-      "status": "not_started",
+      "status": "verified",
       "owner": "implementation-agent",
       "commit": null,
-      "tests": [],
-      "evidence": [],
+      "tests": [
+        "uv run --locked pytest --cov",
+        "uv run --locked ruff check .",
+        "uv run --locked mypy"
+      ],
+      "evidence": [
+        "docs/phase-01-report.md"
+      ],
       "blocker": null,
-      "next_action": "Follow approved plan dependency gates."
+      "next_action": "Preserve G00/G01 gating; complete remaining independent infrastructure."
     },
     {
       "id": "SC-01.02.1",
@@ -432,13 +456,19 @@
       "depends_on": [
         "G00"
       ],
-      "status": "not_started",
+      "status": "in_progress",
       "owner": "implementation-agent",
       "commit": null,
-      "tests": [],
-      "evidence": [],
-      "blocker": null,
-      "next_action": "Follow approved plan dependency gates."
+      "tests": [
+        "uv run --locked pytest --cov",
+        "uv run --locked ruff check .",
+        "uv run --locked mypy"
+      ],
+      "evidence": [
+        "docs/phase-01-report.md"
+      ],
+      "blocker": "See unimplemented services and unexecuted platform checks in phase-01 report.",
+      "next_action": "Preserve G00/G01 gating; complete remaining independent infrastructure."
     },
     {
       "id": "SC-01.02.2",
@@ -446,13 +476,19 @@
       "depends_on": [
         "G00"
       ],
-      "status": "not_started",
+      "status": "in_progress",
       "owner": "implementation-agent",
       "commit": null,
-      "tests": [],
-      "evidence": [],
-      "blocker": null,
-      "next_action": "Follow approved plan dependency gates."
+      "tests": [
+        "uv run --locked pytest --cov",
+        "uv run --locked ruff check .",
+        "uv run --locked mypy"
+      ],
+      "evidence": [
+        "docs/phase-01-report.md"
+      ],
+      "blocker": "See unimplemented services and unexecuted platform checks in phase-01 report.",
+      "next_action": "Preserve G00/G01 gating; complete remaining independent infrastructure."
     },
     {
       "id": "SC-01.02.3",
@@ -460,13 +496,19 @@
       "depends_on": [
         "G00"
       ],
-      "status": "not_started",
+      "status": "verified",
       "owner": "implementation-agent",
       "commit": null,
-      "tests": [],
-      "evidence": [],
+      "tests": [
+        "uv run --locked pytest --cov",
+        "uv run --locked ruff check .",
+        "uv run --locked mypy"
+      ],
+      "evidence": [
+        "docs/phase-01-report.md"
+      ],
       "blocker": null,
-      "next_action": "Follow approved plan dependency gates."
+      "next_action": "Preserve G00/G01 gating; complete remaining independent infrastructure."
     },
     {
       "id": "SC-01.02.4",
@@ -474,13 +516,19 @@
       "depends_on": [
         "G00"
       ],
-      "status": "not_started",
+      "status": "in_progress",
       "owner": "implementation-agent",
       "commit": null,
-      "tests": [],
-      "evidence": [],
-      "blocker": null,
-      "next_action": "Follow approved plan dependency gates."
+      "tests": [
+        "uv run --locked pytest --cov",
+        "uv run --locked ruff check .",
+        "uv run --locked mypy"
+      ],
+      "evidence": [
+        "docs/phase-01-report.md"
+      ],
+      "blocker": "See unimplemented services and unexecuted platform checks in phase-01 report.",
+      "next_action": "Preserve G00/G01 gating; complete remaining independent infrastructure."
     },
     {
       "id": "SC-01.03.1",
@@ -488,13 +536,19 @@
       "depends_on": [
         "G00"
       ],
-      "status": "not_started",
+      "status": "verified",
       "owner": "implementation-agent",
       "commit": null,
-      "tests": [],
-      "evidence": [],
+      "tests": [
+        "uv run --locked pytest --cov",
+        "uv run --locked ruff check .",
+        "uv run --locked mypy"
+      ],
+      "evidence": [
+        "docs/phase-01-report.md"
+      ],
       "blocker": null,
-      "next_action": "Follow approved plan dependency gates."
+      "next_action": "Preserve G00/G01 gating; complete remaining independent infrastructure."
     },
     {
       "id": "SC-01.03.2",
@@ -502,13 +556,19 @@
       "depends_on": [
         "G00"
       ],
-      "status": "not_started",
+      "status": "in_progress",
       "owner": "implementation-agent",
       "commit": null,
-      "tests": [],
-      "evidence": [],
-      "blocker": null,
-      "next_action": "Follow approved plan dependency gates."
+      "tests": [
+        "uv run --locked pytest --cov",
+        "uv run --locked ruff check .",
+        "uv run --locked mypy"
+      ],
+      "evidence": [
+        "docs/phase-01-report.md"
+      ],
+      "blocker": "See unimplemented services and unexecuted platform checks in phase-01 report.",
+      "next_action": "Preserve G00/G01 gating; complete remaining independent infrastructure."
     },
     {
       "id": "SC-01.03.3",
@@ -516,13 +576,19 @@
       "depends_on": [
         "G00"
       ],
-      "status": "not_started",
+      "status": "verified",
       "owner": "implementation-agent",
       "commit": null,
-      "tests": [],
-      "evidence": [],
+      "tests": [
+        "uv run --locked pytest --cov",
+        "uv run --locked ruff check .",
+        "uv run --locked mypy"
+      ],
+      "evidence": [
+        "docs/phase-01-report.md"
+      ],
       "blocker": null,
-      "next_action": "Follow approved plan dependency gates."
+      "next_action": "Preserve G00/G01 gating; complete remaining independent infrastructure."
     },
     {
       "id": "SC-01.03.4",
@@ -530,13 +596,19 @@
       "depends_on": [
         "G00"
       ],
-      "status": "not_started",
+      "status": "verified",
       "owner": "implementation-agent",
       "commit": null,
-      "tests": [],
-      "evidence": [],
+      "tests": [
+        "uv run --locked pytest --cov",
+        "uv run --locked ruff check .",
+        "uv run --locked mypy"
+      ],
+      "evidence": [
+        "docs/phase-01-report.md"
+      ],
       "blocker": null,
-      "next_action": "Follow approved plan dependency gates."
+      "next_action": "Preserve G00/G01 gating; complete remaining independent infrastructure."
     },
     {
       "id": "SC-01.04.1",
@@ -544,13 +616,19 @@
       "depends_on": [
         "G00"
       ],
-      "status": "not_started",
+      "status": "in_progress",
       "owner": "implementation-agent",
       "commit": null,
-      "tests": [],
-      "evidence": [],
-      "blocker": null,
-      "next_action": "Follow approved plan dependency gates."
+      "tests": [
+        "uv run --locked pytest --cov",
+        "uv run --locked ruff check .",
+        "uv run --locked mypy"
+      ],
+      "evidence": [
+        "docs/phase-01-report.md"
+      ],
+      "blocker": "See unimplemented services and unexecuted platform checks in phase-01 report.",
+      "next_action": "Preserve G00/G01 gating; complete remaining independent infrastructure."
     },
     {
       "id": "SC-01.04.2",
@@ -561,10 +639,16 @@
       "status": "not_started",
       "owner": "implementation-agent",
       "commit": null,
-      "tests": [],
-      "evidence": [],
-      "blocker": null,
-      "next_action": "Follow approved plan dependency gates."
+      "tests": [
+        "uv run --locked pytest --cov",
+        "uv run --locked ruff check .",
+        "uv run --locked mypy"
+      ],
+      "evidence": [
+        "docs/phase-01-report.md"
+      ],
+      "blocker": "See unimplemented services and unexecuted platform checks in phase-01 report.",
+      "next_action": "Preserve G00/G01 gating; complete remaining independent infrastructure."
     },
     {
       "id": "SC-01.04.3",
@@ -572,13 +656,19 @@
       "depends_on": [
         "G00"
       ],
-      "status": "not_started",
+      "status": "in_progress",
       "owner": "implementation-agent",
       "commit": null,
-      "tests": [],
-      "evidence": [],
-      "blocker": null,
-      "next_action": "Follow approved plan dependency gates."
+      "tests": [
+        "uv run --locked pytest --cov",
+        "uv run --locked ruff check .",
+        "uv run --locked mypy"
+      ],
+      "evidence": [
+        "docs/phase-01-report.md"
+      ],
+      "blocker": "See unimplemented services and unexecuted platform checks in phase-01 report.",
+      "next_action": "Preserve G00/G01 gating; complete remaining independent infrastructure."
     },
     {
       "id": "SC-01.04.4",
@@ -586,13 +676,19 @@
       "depends_on": [
         "G00"
       ],
-      "status": "not_started",
+      "status": "in_progress",
       "owner": "implementation-agent",
       "commit": null,
-      "tests": [],
-      "evidence": [],
-      "blocker": null,
-      "next_action": "Follow approved plan dependency gates."
+      "tests": [
+        "uv run --locked pytest --cov",
+        "uv run --locked ruff check .",
+        "uv run --locked mypy"
+      ],
+      "evidence": [
+        "docs/phase-01-report.md"
+      ],
+      "blocker": "See unimplemented services and unexecuted platform checks in phase-01 report.",
+      "next_action": "Preserve G00/G01 gating; complete remaining independent infrastructure."
     },
     {
       "id": "SC-01.05.1",
@@ -600,13 +696,19 @@
       "depends_on": [
         "G00"
       ],
-      "status": "not_started",
+      "status": "verified",
       "owner": "implementation-agent",
       "commit": null,
-      "tests": [],
-      "evidence": [],
+      "tests": [
+        "uv run --locked pytest --cov",
+        "uv run --locked ruff check .",
+        "uv run --locked mypy"
+      ],
+      "evidence": [
+        "docs/phase-01-report.md"
+      ],
       "blocker": null,
-      "next_action": "Follow approved plan dependency gates."
+      "next_action": "Preserve G00/G01 gating; complete remaining independent infrastructure."
     },
     {
       "id": "SC-01.05.2",
@@ -614,13 +716,19 @@
       "depends_on": [
         "G00"
       ],
-      "status": "not_started",
+      "status": "verified",
       "owner": "implementation-agent",
       "commit": null,
-      "tests": [],
-      "evidence": [],
+      "tests": [
+        "uv run --locked pytest --cov",
+        "uv run --locked ruff check .",
+        "uv run --locked mypy"
+      ],
+      "evidence": [
+        "docs/phase-01-report.md"
+      ],
       "blocker": null,
-      "next_action": "Follow approved plan dependency gates."
+      "next_action": "Preserve G00/G01 gating; complete remaining independent infrastructure."
     },
     {
       "id": "SC-01.05.3",
@@ -628,13 +736,19 @@
       "depends_on": [
         "G00"
       ],
-      "status": "not_started",
+      "status": "implemented_unverified",
       "owner": "implementation-agent",
       "commit": null,
-      "tests": [],
-      "evidence": [],
-      "blocker": null,
-      "next_action": "Follow approved plan dependency gates."
+      "tests": [
+        "uv run --locked pytest --cov",
+        "uv run --locked ruff check .",
+        "uv run --locked mypy"
+      ],
+      "evidence": [
+        "docs/phase-01-report.md"
+      ],
+      "blocker": "See unimplemented services and unexecuted platform checks in phase-01 report.",
+      "next_action": "Preserve G00/G01 gating; complete remaining independent infrastructure."
     },
     {
       "id": "SC-01.05.4",
@@ -642,13 +756,19 @@
       "depends_on": [
         "G00"
       ],
-      "status": "not_started",
+      "status": "in_progress",
       "owner": "implementation-agent",
       "commit": null,
-      "tests": [],
-      "evidence": [],
-      "blocker": null,
-      "next_action": "Follow approved plan dependency gates."
+      "tests": [
+        "uv run --locked pytest --cov",
+        "uv run --locked ruff check .",
+        "uv run --locked mypy"
+      ],
+      "evidence": [
+        "docs/phase-01-report.md"
+      ],
+      "blocker": "See unimplemented services and unexecuted platform checks in phase-01 report.",
+      "next_action": "Preserve G00/G01 gating; complete remaining independent infrastructure."
     },
     {
       "id": "SC-02.01.1",
@@ -656,12 +776,12 @@
       "depends_on": [
         "G01"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -670,12 +790,12 @@
       "depends_on": [
         "G01"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -684,12 +804,12 @@
       "depends_on": [
         "G01"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -698,12 +818,12 @@
       "depends_on": [
         "G01"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -712,12 +832,12 @@
       "depends_on": [
         "G01"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -726,12 +846,12 @@
       "depends_on": [
         "G01"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -740,12 +860,12 @@
       "depends_on": [
         "G01"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -754,12 +874,12 @@
       "depends_on": [
         "G01"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -768,12 +888,12 @@
       "depends_on": [
         "G01"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -782,12 +902,12 @@
       "depends_on": [
         "G01"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -796,12 +916,12 @@
       "depends_on": [
         "G01"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -810,12 +930,12 @@
       "depends_on": [
         "G01"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -824,12 +944,12 @@
       "depends_on": [
         "G01"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -838,12 +958,12 @@
       "depends_on": [
         "G01"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -852,12 +972,12 @@
       "depends_on": [
         "G01"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -866,12 +986,12 @@
       "depends_on": [
         "G01"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -880,12 +1000,12 @@
       "depends_on": [
         "G01"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -894,12 +1014,12 @@
       "depends_on": [
         "G01"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -908,12 +1028,12 @@
       "depends_on": [
         "G01"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -922,12 +1042,12 @@
       "depends_on": [
         "G01"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -936,12 +1056,12 @@
       "depends_on": [
         "G01"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -950,12 +1070,12 @@
       "depends_on": [
         "G01"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -964,12 +1084,12 @@
       "depends_on": [
         "G01"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -978,12 +1098,12 @@
       "depends_on": [
         "G01"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -992,12 +1112,12 @@
       "depends_on": [
         "G01"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1006,12 +1126,12 @@
       "depends_on": [
         "G02"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1020,12 +1140,12 @@
       "depends_on": [
         "G02"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1034,12 +1154,12 @@
       "depends_on": [
         "G02"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1048,12 +1168,12 @@
       "depends_on": [
         "G02"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1062,12 +1182,12 @@
       "depends_on": [
         "G02"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1076,12 +1196,12 @@
       "depends_on": [
         "G02"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1090,12 +1210,12 @@
       "depends_on": [
         "G02"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1104,12 +1224,12 @@
       "depends_on": [
         "G02"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1118,12 +1238,12 @@
       "depends_on": [
         "G02"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1132,12 +1252,12 @@
       "depends_on": [
         "G02"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1146,12 +1266,12 @@
       "depends_on": [
         "G02"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1160,12 +1280,12 @@
       "depends_on": [
         "G02"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1174,12 +1294,12 @@
       "depends_on": [
         "G02"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1188,12 +1308,12 @@
       "depends_on": [
         "G02"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1202,12 +1322,12 @@
       "depends_on": [
         "G02"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1216,12 +1336,12 @@
       "depends_on": [
         "G02"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1230,12 +1350,12 @@
       "depends_on": [
         "G02"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1244,12 +1364,12 @@
       "depends_on": [
         "G02"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1258,12 +1378,12 @@
       "depends_on": [
         "G02"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1272,12 +1392,12 @@
       "depends_on": [
         "G02"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1286,12 +1406,12 @@
       "depends_on": [
         "G02"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1300,12 +1420,12 @@
       "depends_on": [
         "G02"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1314,12 +1434,12 @@
       "depends_on": [
         "G02"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1328,12 +1448,12 @@
       "depends_on": [
         "G03"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1342,12 +1462,12 @@
       "depends_on": [
         "G03"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1356,12 +1476,12 @@
       "depends_on": [
         "G03"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1370,12 +1490,12 @@
       "depends_on": [
         "G03"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1384,12 +1504,12 @@
       "depends_on": [
         "G03"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1398,12 +1518,12 @@
       "depends_on": [
         "G03"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1412,12 +1532,12 @@
       "depends_on": [
         "G03"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1426,12 +1546,12 @@
       "depends_on": [
         "G03"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1440,12 +1560,12 @@
       "depends_on": [
         "G03"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1454,12 +1574,12 @@
       "depends_on": [
         "G03"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1468,12 +1588,12 @@
       "depends_on": [
         "G03"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1482,12 +1602,12 @@
       "depends_on": [
         "G03"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1496,12 +1616,12 @@
       "depends_on": [
         "G03"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1510,12 +1630,12 @@
       "depends_on": [
         "G03"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1524,12 +1644,12 @@
       "depends_on": [
         "G03"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1538,12 +1658,12 @@
       "depends_on": [
         "G03"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1552,12 +1672,12 @@
       "depends_on": [
         "G03"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1566,12 +1686,12 @@
       "depends_on": [
         "G03"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1580,12 +1700,12 @@
       "depends_on": [
         "G03"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1594,12 +1714,12 @@
       "depends_on": [
         "G03"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1608,12 +1728,12 @@
       "depends_on": [
         "G04"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1622,12 +1742,12 @@
       "depends_on": [
         "G04"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1636,12 +1756,12 @@
       "depends_on": [
         "G04"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1650,12 +1770,12 @@
       "depends_on": [
         "G04"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1664,12 +1784,12 @@
       "depends_on": [
         "G04"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1678,12 +1798,12 @@
       "depends_on": [
         "G04"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1692,12 +1812,12 @@
       "depends_on": [
         "G04"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1706,12 +1826,12 @@
       "depends_on": [
         "G04"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1720,12 +1840,12 @@
       "depends_on": [
         "G04"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1734,12 +1854,12 @@
       "depends_on": [
         "G04"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1748,12 +1868,12 @@
       "depends_on": [
         "G04"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1762,12 +1882,12 @@
       "depends_on": [
         "G04"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1776,12 +1896,12 @@
       "depends_on": [
         "G04"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1790,12 +1910,12 @@
       "depends_on": [
         "G04"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1804,12 +1924,12 @@
       "depends_on": [
         "G04"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1818,12 +1938,12 @@
       "depends_on": [
         "G04"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1832,12 +1952,12 @@
       "depends_on": [
         "G04"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1846,12 +1966,12 @@
       "depends_on": [
         "G04"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1860,12 +1980,12 @@
       "depends_on": [
         "G05"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1874,12 +1994,12 @@
       "depends_on": [
         "G05"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1888,12 +2008,12 @@
       "depends_on": [
         "G05"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1902,12 +2022,12 @@
       "depends_on": [
         "G05"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1916,12 +2036,12 @@
       "depends_on": [
         "G05"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1930,12 +2050,12 @@
       "depends_on": [
         "G05"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1944,12 +2064,12 @@
       "depends_on": [
         "G05"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1958,12 +2078,12 @@
       "depends_on": [
         "G05"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1972,12 +2092,12 @@
       "depends_on": [
         "G05"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -1986,12 +2106,12 @@
       "depends_on": [
         "G05"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2000,12 +2120,12 @@
       "depends_on": [
         "G05"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2014,12 +2134,12 @@
       "depends_on": [
         "G05"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2028,12 +2148,12 @@
       "depends_on": [
         "G05"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2042,12 +2162,12 @@
       "depends_on": [
         "G05"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2056,12 +2176,12 @@
       "depends_on": [
         "G05"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2070,12 +2190,12 @@
       "depends_on": [
         "G05"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2084,12 +2204,12 @@
       "depends_on": [
         "G05"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2098,12 +2218,12 @@
       "depends_on": [
         "G05"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2112,12 +2232,12 @@
       "depends_on": [
         "G05"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2126,12 +2246,12 @@
       "depends_on": [
         "G05"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2140,12 +2260,12 @@
       "depends_on": [
         "G06"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2154,12 +2274,12 @@
       "depends_on": [
         "G06"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2168,12 +2288,12 @@
       "depends_on": [
         "G06"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2182,12 +2302,12 @@
       "depends_on": [
         "G06"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2196,12 +2316,12 @@
       "depends_on": [
         "G06"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2210,12 +2330,12 @@
       "depends_on": [
         "G06"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2224,12 +2344,12 @@
       "depends_on": [
         "G06"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2238,12 +2358,12 @@
       "depends_on": [
         "G06"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2252,12 +2372,12 @@
       "depends_on": [
         "G06"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2266,12 +2386,12 @@
       "depends_on": [
         "G06"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2280,12 +2400,12 @@
       "depends_on": [
         "G06"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2294,12 +2414,12 @@
       "depends_on": [
         "G06"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2308,12 +2428,12 @@
       "depends_on": [
         "G06"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2322,12 +2442,12 @@
       "depends_on": [
         "G06"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2336,12 +2456,12 @@
       "depends_on": [
         "G06"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2350,12 +2470,12 @@
       "depends_on": [
         "G06"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2364,12 +2484,12 @@
       "depends_on": [
         "G06"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2378,12 +2498,12 @@
       "depends_on": [
         "G06"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2392,12 +2512,12 @@
       "depends_on": [
         "G06"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2406,12 +2526,12 @@
       "depends_on": [
         "G06"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2420,12 +2540,12 @@
       "depends_on": [
         "G06"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2434,12 +2554,12 @@
       "depends_on": [
         "G06"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2448,12 +2568,12 @@
       "depends_on": [
         "G06"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2462,12 +2582,12 @@
       "depends_on": [
         "G06"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2476,12 +2596,12 @@
       "depends_on": [
         "G06"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2490,12 +2610,12 @@
       "depends_on": [
         "G06"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2504,12 +2624,12 @@
       "depends_on": [
         "G06"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2518,12 +2638,12 @@
       "depends_on": [
         "G06"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2532,12 +2652,12 @@
       "depends_on": [
         "G06"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2546,12 +2666,12 @@
       "depends_on": [
         "G06"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2560,12 +2680,12 @@
       "depends_on": [
         "G06"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2574,12 +2694,12 @@
       "depends_on": [
         "G06"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2588,12 +2708,12 @@
       "depends_on": [
         "G07"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2602,12 +2722,12 @@
       "depends_on": [
         "G07"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2616,12 +2736,12 @@
       "depends_on": [
         "G07"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2630,12 +2750,12 @@
       "depends_on": [
         "G07"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2644,12 +2764,12 @@
       "depends_on": [
         "G07"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2658,12 +2778,12 @@
       "depends_on": [
         "G07"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2672,12 +2792,12 @@
       "depends_on": [
         "G07"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2686,12 +2806,12 @@
       "depends_on": [
         "G07"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2700,12 +2820,12 @@
       "depends_on": [
         "G07"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2714,12 +2834,12 @@
       "depends_on": [
         "G07"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2728,12 +2848,12 @@
       "depends_on": [
         "G07"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2742,12 +2862,12 @@
       "depends_on": [
         "G07"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2756,12 +2876,12 @@
       "depends_on": [
         "G07"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2770,12 +2890,12 @@
       "depends_on": [
         "G07"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2784,12 +2904,12 @@
       "depends_on": [
         "G07"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2798,12 +2918,12 @@
       "depends_on": [
         "G08"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2812,12 +2932,12 @@
       "depends_on": [
         "G08"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2826,12 +2946,12 @@
       "depends_on": [
         "G08"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2840,12 +2960,12 @@
       "depends_on": [
         "G08"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2854,12 +2974,12 @@
       "depends_on": [
         "G08"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2868,12 +2988,12 @@
       "depends_on": [
         "G08"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2882,12 +3002,12 @@
       "depends_on": [
         "G08"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2896,12 +3016,12 @@
       "depends_on": [
         "G08"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2910,12 +3030,12 @@
       "depends_on": [
         "G08"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2924,12 +3044,12 @@
       "depends_on": [
         "G08"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2938,12 +3058,12 @@
       "depends_on": [
         "G08"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2952,12 +3072,12 @@
       "depends_on": [
         "G08"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2966,12 +3086,12 @@
       "depends_on": [
         "G08"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2980,12 +3100,12 @@
       "depends_on": [
         "G08"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -2994,12 +3114,12 @@
       "depends_on": [
         "G08"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3008,12 +3128,12 @@
       "depends_on": [
         "G08"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3022,12 +3142,12 @@
       "depends_on": [
         "G08"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3036,12 +3156,12 @@
       "depends_on": [
         "G08"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3050,12 +3170,12 @@
       "depends_on": [
         "G08"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3064,12 +3184,12 @@
       "depends_on": [
         "G08"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3078,12 +3198,12 @@
       "depends_on": [
         "G08"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3092,12 +3212,12 @@
       "depends_on": [
         "G08"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3106,12 +3226,12 @@
       "depends_on": [
         "G08"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3120,12 +3240,12 @@
       "depends_on": [
         "G09"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3134,12 +3254,12 @@
       "depends_on": [
         "G09"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3148,12 +3268,12 @@
       "depends_on": [
         "G09"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3162,12 +3282,12 @@
       "depends_on": [
         "G09"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3176,12 +3296,12 @@
       "depends_on": [
         "G09"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3190,12 +3310,12 @@
       "depends_on": [
         "G09"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3204,12 +3324,12 @@
       "depends_on": [
         "G09"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3218,12 +3338,12 @@
       "depends_on": [
         "G09"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3232,12 +3352,12 @@
       "depends_on": [
         "G09"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3246,12 +3366,12 @@
       "depends_on": [
         "G09"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3260,12 +3380,12 @@
       "depends_on": [
         "G09"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3274,12 +3394,12 @@
       "depends_on": [
         "G09"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3288,12 +3408,12 @@
       "depends_on": [
         "G09"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3302,12 +3422,12 @@
       "depends_on": [
         "G09"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3316,12 +3436,12 @@
       "depends_on": [
         "G09"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3330,12 +3450,12 @@
       "depends_on": [
         "G09"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3344,12 +3464,12 @@
       "depends_on": [
         "G09"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3358,12 +3478,12 @@
       "depends_on": [
         "G09"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3372,12 +3492,12 @@
       "depends_on": [
         "G09"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3386,12 +3506,12 @@
       "depends_on": [
         "G09"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3400,12 +3520,12 @@
       "depends_on": [
         "G09"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3414,12 +3534,12 @@
       "depends_on": [
         "G09"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3428,12 +3548,12 @@
       "depends_on": [
         "G09"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3442,12 +3562,12 @@
       "depends_on": [
         "G09"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3456,12 +3576,12 @@
       "depends_on": [
         "G09"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3470,12 +3590,12 @@
       "depends_on": [
         "G09"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3484,12 +3604,12 @@
       "depends_on": [
         "G09"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3498,12 +3618,12 @@
       "depends_on": [
         "G09"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3512,12 +3632,12 @@
       "depends_on": [
         "G09"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3526,12 +3646,12 @@
       "depends_on": [
         "G09"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3540,12 +3660,12 @@
       "depends_on": [
         "G09"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3554,12 +3674,12 @@
       "depends_on": [
         "G09"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3568,12 +3688,12 @@
       "depends_on": [
         "G09"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3582,12 +3702,12 @@
       "depends_on": [
         "G09"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3596,12 +3716,12 @@
       "depends_on": [
         "G09"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3610,12 +3730,12 @@
       "depends_on": [
         "G09"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3624,12 +3744,12 @@
       "depends_on": [
         "G10"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3638,12 +3758,12 @@
       "depends_on": [
         "G10"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3652,12 +3772,12 @@
       "depends_on": [
         "G10"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3666,12 +3786,12 @@
       "depends_on": [
         "G10"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3680,12 +3800,12 @@
       "depends_on": [
         "G10"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3694,12 +3814,12 @@
       "depends_on": [
         "G10"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3708,12 +3828,12 @@
       "depends_on": [
         "G10"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3722,12 +3842,12 @@
       "depends_on": [
         "G10"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3736,12 +3856,12 @@
       "depends_on": [
         "G10"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3750,12 +3870,12 @@
       "depends_on": [
         "G10"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3764,12 +3884,12 @@
       "depends_on": [
         "G10"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3778,12 +3898,12 @@
       "depends_on": [
         "G10"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3792,12 +3912,12 @@
       "depends_on": [
         "G10"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3806,12 +3926,12 @@
       "depends_on": [
         "G10"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3820,12 +3940,12 @@
       "depends_on": [
         "G10"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3834,12 +3954,12 @@
       "depends_on": [
         "G10"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3848,12 +3968,12 @@
       "depends_on": [
         "G10"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3862,12 +3982,12 @@
       "depends_on": [
         "G10"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3876,12 +3996,12 @@
       "depends_on": [
         "G10"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3890,12 +4010,12 @@
       "depends_on": [
         "G10"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3904,12 +4024,12 @@
       "depends_on": [
         "G10"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3918,12 +4038,12 @@
       "depends_on": [
         "G10"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3932,12 +4052,12 @@
       "depends_on": [
         "G10"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3946,12 +4066,12 @@
       "depends_on": [
         "G10"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3960,12 +4080,12 @@
       "depends_on": [
         "G11"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3974,12 +4094,12 @@
       "depends_on": [
         "G11"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -3988,12 +4108,12 @@
       "depends_on": [
         "G11"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4002,12 +4122,12 @@
       "depends_on": [
         "G11"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4016,12 +4136,12 @@
       "depends_on": [
         "G11"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4030,12 +4150,12 @@
       "depends_on": [
         "G11"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4044,12 +4164,12 @@
       "depends_on": [
         "G11"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4058,12 +4178,12 @@
       "depends_on": [
         "G11"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4072,12 +4192,12 @@
       "depends_on": [
         "G11"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4086,12 +4206,12 @@
       "depends_on": [
         "G11"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4100,12 +4220,12 @@
       "depends_on": [
         "G11"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4114,12 +4234,12 @@
       "depends_on": [
         "G11"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4128,12 +4248,12 @@
       "depends_on": [
         "G11"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4142,12 +4262,12 @@
       "depends_on": [
         "G11"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4156,12 +4276,12 @@
       "depends_on": [
         "G11"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4170,12 +4290,12 @@
       "depends_on": [
         "G11"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4184,12 +4304,12 @@
       "depends_on": [
         "G11"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4198,12 +4318,12 @@
       "depends_on": [
         "G11"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4212,12 +4332,12 @@
       "depends_on": [
         "G11"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4226,12 +4346,12 @@
       "depends_on": [
         "G11"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4240,12 +4360,12 @@
       "depends_on": [
         "G11"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4254,12 +4374,12 @@
       "depends_on": [
         "G11"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4268,12 +4388,12 @@
       "depends_on": [
         "G11"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4282,12 +4402,12 @@
       "depends_on": [
         "G11"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4296,12 +4416,12 @@
       "depends_on": [
         "G11"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4310,12 +4430,12 @@
       "depends_on": [
         "G11"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4324,12 +4444,12 @@
       "depends_on": [
         "G11"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4338,12 +4458,12 @@
       "depends_on": [
         "G12"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4352,12 +4472,12 @@
       "depends_on": [
         "G12"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4366,12 +4486,12 @@
       "depends_on": [
         "G12"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4380,12 +4500,12 @@
       "depends_on": [
         "G12"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4394,12 +4514,12 @@
       "depends_on": [
         "G12"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4408,12 +4528,12 @@
       "depends_on": [
         "G12"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4422,12 +4542,12 @@
       "depends_on": [
         "G12"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4436,12 +4556,12 @@
       "depends_on": [
         "G12"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4450,12 +4570,12 @@
       "depends_on": [
         "G12"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4464,12 +4584,12 @@
       "depends_on": [
         "G12"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4478,12 +4598,12 @@
       "depends_on": [
         "G12"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4492,12 +4612,12 @@
       "depends_on": [
         "G12"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4506,12 +4626,12 @@
       "depends_on": [
         "G12"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4520,12 +4640,12 @@
       "depends_on": [
         "G12"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4534,12 +4654,12 @@
       "depends_on": [
         "G12"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4548,12 +4668,12 @@
       "depends_on": [
         "G12"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4562,12 +4682,12 @@
       "depends_on": [
         "G12"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4576,12 +4696,12 @@
       "depends_on": [
         "G12"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4590,12 +4710,12 @@
       "depends_on": [
         "G12"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4604,12 +4724,12 @@
       "depends_on": [
         "G12"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4618,12 +4738,12 @@
       "depends_on": [
         "G12"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4632,12 +4752,12 @@
       "depends_on": [
         "G12"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4646,12 +4766,12 @@
       "depends_on": [
         "G12"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4660,12 +4780,12 @@
       "depends_on": [
         "G12"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4674,12 +4794,12 @@
       "depends_on": [
         "G12"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4688,12 +4808,12 @@
       "depends_on": [
         "G12"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4702,12 +4822,12 @@
       "depends_on": [
         "G12"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4716,12 +4836,12 @@
       "depends_on": [
         "G13"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4730,12 +4850,12 @@
       "depends_on": [
         "G13"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4744,12 +4864,12 @@
       "depends_on": [
         "G13"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4758,12 +4878,12 @@
       "depends_on": [
         "G13"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4772,12 +4892,12 @@
       "depends_on": [
         "G13"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4786,12 +4906,12 @@
       "depends_on": [
         "G13"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4800,12 +4920,12 @@
       "depends_on": [
         "G13"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4814,12 +4934,12 @@
       "depends_on": [
         "G13"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4828,12 +4948,12 @@
       "depends_on": [
         "G13"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4842,12 +4962,12 @@
       "depends_on": [
         "G13"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4856,12 +4976,12 @@
       "depends_on": [
         "G13"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4870,12 +4990,12 @@
       "depends_on": [
         "G13"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4884,12 +5004,12 @@
       "depends_on": [
         "G13"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4898,12 +5018,12 @@
       "depends_on": [
         "G13"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4912,12 +5032,12 @@
       "depends_on": [
         "G13"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4926,12 +5046,12 @@
       "depends_on": [
         "G13"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4940,12 +5060,12 @@
       "depends_on": [
         "G13"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4954,12 +5074,12 @@
       "depends_on": [
         "G13"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4968,12 +5088,12 @@
       "depends_on": [
         "G13"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4982,12 +5102,12 @@
       "depends_on": [
         "G13"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -4996,12 +5116,12 @@
       "depends_on": [
         "G13"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5010,12 +5130,12 @@
       "depends_on": [
         "G13"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5024,12 +5144,12 @@
       "depends_on": [
         "G13"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5038,12 +5158,12 @@
       "depends_on": [
         "G13"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5052,12 +5172,12 @@
       "depends_on": [
         "G14"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5066,12 +5186,12 @@
       "depends_on": [
         "G14"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5080,12 +5200,12 @@
       "depends_on": [
         "G14"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5094,12 +5214,12 @@
       "depends_on": [
         "G14"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5108,12 +5228,12 @@
       "depends_on": [
         "G14"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5122,12 +5242,12 @@
       "depends_on": [
         "G14"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5136,12 +5256,12 @@
       "depends_on": [
         "G14"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5150,12 +5270,12 @@
       "depends_on": [
         "G14"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5164,12 +5284,12 @@
       "depends_on": [
         "G14"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5178,12 +5298,12 @@
       "depends_on": [
         "G14"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5192,12 +5312,12 @@
       "depends_on": [
         "G14"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5206,12 +5326,12 @@
       "depends_on": [
         "G14"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5220,12 +5340,12 @@
       "depends_on": [
         "G14"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5234,12 +5354,12 @@
       "depends_on": [
         "G14"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5248,12 +5368,12 @@
       "depends_on": [
         "G14"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5262,12 +5382,12 @@
       "depends_on": [
         "G14"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5276,12 +5396,12 @@
       "depends_on": [
         "G14"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5290,12 +5410,12 @@
       "depends_on": [
         "G14"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5304,12 +5424,12 @@
       "depends_on": [
         "G14"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5318,12 +5438,12 @@
       "depends_on": [
         "G14"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5332,12 +5452,12 @@
       "depends_on": [
         "G14"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5346,12 +5466,12 @@
       "depends_on": [
         "G14"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5360,12 +5480,12 @@
       "depends_on": [
         "G14"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5374,12 +5494,12 @@
       "depends_on": [
         "G14"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5388,12 +5508,12 @@
       "depends_on": [
         "G15"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5402,12 +5522,12 @@
       "depends_on": [
         "G15"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5416,12 +5536,12 @@
       "depends_on": [
         "G15"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5430,12 +5550,12 @@
       "depends_on": [
         "G15"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5444,12 +5564,12 @@
       "depends_on": [
         "G15"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5458,12 +5578,12 @@
       "depends_on": [
         "G15"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5472,12 +5592,12 @@
       "depends_on": [
         "G15"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5486,12 +5606,12 @@
       "depends_on": [
         "G15"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5500,12 +5620,12 @@
       "depends_on": [
         "G15"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5514,12 +5634,12 @@
       "depends_on": [
         "G15"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5528,12 +5648,12 @@
       "depends_on": [
         "G15"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5542,12 +5662,12 @@
       "depends_on": [
         "G15"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5556,12 +5676,12 @@
       "depends_on": [
         "G15"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5570,12 +5690,12 @@
       "depends_on": [
         "G15"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5584,12 +5704,12 @@
       "depends_on": [
         "G15"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5598,12 +5718,12 @@
       "depends_on": [
         "G15"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5612,12 +5732,12 @@
       "depends_on": [
         "G15"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5626,12 +5746,12 @@
       "depends_on": [
         "G15"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5640,12 +5760,12 @@
       "depends_on": [
         "G15"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     },
     {
@@ -5654,12 +5774,12 @@
       "depends_on": [
         "G15"
       ],
-      "status": "not_started",
+      "status": "blocked",
       "owner": "implementation-agent",
       "commit": null,
       "tests": [],
       "evidence": [],
-      "blocker": null,
+      "blocker": "Required dependency gates have not passed.",
       "next_action": "Follow approved plan dependency gates."
     }
   ]

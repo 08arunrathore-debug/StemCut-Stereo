@@ -11,7 +11,7 @@ numbered subtask and retains dependencies, evidence and blockers.
 | Phase | Status | Gate / remaining work |
 |---|---|---|
 | 00 Research/rights | in_progress | G00 not passed: official artifact, complete rights, frozen benchmark/resources unresolved |
-| 01 Foundation | not_started | Independent work allowed; requires lockfile, contracts, diagnostics, tests and platform verification |
+| 01 Foundation | in_progress | Tested Linux core/CLI foundations; G01 not passed: full runtime services and cross-platform evidence remain |
 | 02 Dataset | blocked | G00/G01; no corpus acquired or licensed reference manifest frozen |
 | 03 Model | blocked | G02; no real model/learning evidence |
 | 04 Training | blocked | G02/G03; no trained checkpoint |
@@ -48,3 +48,9 @@ numbered subtask and retains dependencies, evidence and blockers.
 - Remaining: source-corpus audit, trusted artifact, stereo compatibility, exact
   architecture unknowns, fixed test split, stereo limits and reference hardware.
 - Next safe task: independent phase-01 infrastructure with tests.
+
+## Phase 01 report
+
+See the detailed [phase-01 evidence report](docs/phase-01-report.md). The current
+package is a diagnostic foundation, not the phase-08 real separation CLI.
+Source/wheel packaging of the foundation is not phase-15 desktop packaging.

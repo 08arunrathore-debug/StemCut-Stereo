@@ -1,0 +1,55 @@
+{
+  "checked_on": "2026-12-06",
+  "scope": "runtime Python dependencies only; metadata is not a legal determination",
+  "dependencies": [
+    {
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "license_expression": "MIT",
+      "license_summary": [],
+      "known_vulnerabilities": 0
+    },
+    {
+      "name": "numpy",
+      "version": "2.5.5",
+      "license_expression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "license_summary": [],
+      "known_vulnerabilities": 0
+    },
+    {
+      "name": "platformdirs",
+      "version": "4.14.9",
+      "license_expression": "MIT",
+      "license_summary": [],
+      "known_vulnerabilities": 0
+    },
+    {
+      "name": "pydantic",
+      "version": "2.14.4",
+      "license_expression": "MIT",
+      "license_summary": [],
+      "known_vulnerabilities": 0
+    },
+    {
+      "name": "pydantic-core",
+      "version": "2.50.5",
+      "license_expression": "MIT",
+      "license_summary": [],
+      "known_vulnerabilities": 0
+    },
+    {
+      "name": "typing-extensions",
+      "version": "4.16.0",
+      "license_expression": "PSF-2.0",
+      "license_summary": [],
+      "known_vulnerabilities": 0
+    },
+    {
+      "name": "typing-inspection",
+      "version": "0.4.5",
+      "license_expression": "MIT",
+      "license_summary": [],
+      "known_vulnerabilities": 0
+    }
+  ]
+}

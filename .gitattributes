@@ -1,0 +1,2 @@
+# The approved plan uses Markdown's two-space hard line breaks; preserve its bytes.
+STEMCUT_STEREO_DEVELOPMENT_PLAN.md whitespace=-blank-at-eol
